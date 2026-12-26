@@ -5,7 +5,8 @@
 param(
     [switch]$CheckOnly,
     [switch]$DryRun,
-    [switch]$TestGui
+    [switch]$TestGui,
+    [switch]$TestDownloadCore
 )
 
 $ErrorActionPreference = "Stop"
@@ -117,6 +118,54 @@ function Get-HttpJson([string]$Url) {
         return ($raw | ConvertFrom-Json)
     } finally {
         $wc.Dispose()
+    }
+}
+
+function Download-StreamToFile([string]$Url, [string]$DestPath, [double]$ExpectedSize, [scriptblock]$OnProgress) {
+    $dir = Split-Path -Parent $DestPath
+    if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+    $req = [System.Net.HttpWebRequest]::Create($Url)
+    $req.UserAgent = $UserAgent
+    $req.AllowAutoRedirect = $true
+    $req.Timeout = 30000
+    $req.ReadWriteTimeout = 60000
+    $resp = $null
+    $inS = $null
+    $outS = $null
+    $ok = $false
+    try {
+        $resp = $req.GetResponse()
+        $total = if ($resp.ContentLength -gt 0) { [double]$resp.ContentLength } elseif ($ExpectedSize -gt 0) { $ExpectedSize } else { 1.0 }
+        $inS = $resp.GetResponseStream()
+        $outS = [System.IO.File]::Create($DestPath)
+        $buf = New-Object byte[] 262144
+        $done = 0L
+        $t0 = [System.Diagnostics.Stopwatch]::StartNew()
+        $lastUi = -200.0
+        while (($n = $inS.Read($buf, 0, $buf.Length)) -gt 0) {
+            $outS.Write($buf, 0, $n)
+            $done += $n
+            $elapsedMs = $t0.Elapsed.TotalMilliseconds
+            if ($OnProgress -and ($elapsedMs - $lastUi) -ge 80.0) {
+                $lastUi = $elapsedMs
+                $pct = [Math]::Min(100, [Math]::Max(0, [int](($done * 100.0) / $total)))
+                $spd = ($done / 1048576.0) / [Math]::Max(0.05, $t0.Elapsed.TotalSeconds)
+                & $OnProgress $done $total $pct $spd
+            }
+        }
+        $outS.Flush()
+        if ($OnProgress) {
+            $spd = ($done / 1048576.0) / [Math]::Max(0.05, $t0.Elapsed.TotalSeconds)
+            & $OnProgress $done $done 100 $spd
+        }
+        $ok = $true
+    } finally {
+        if ($outS) { $outS.Close(); $outS.Dispose() }
+        if ($inS) { $inS.Close(); $inS.Dispose() }
+        if ($resp) { $resp.Close(); $resp.Dispose() }
+        if (-not $ok -and (Test-Path -LiteralPath $DestPath)) {
+            Remove-Item -LiteralPath $DestPath -Force -ErrorAction SilentlyContinue
+        }
     }
 }
 
@@ -534,6 +583,29 @@ try {
         exit 0
     }
 
+    if ($TestDownloadCore) {
+        $info = Get-LatestReleaseInfo
+        $b = $info.Manifest.bundles.core_update
+        $fname = [string]$b.file
+        $url = if ($b.url) { [string]$b.url } else { $info.Assets[$fname] }
+        $dest = Join-Path $DownloadDir $fname
+        Write-Output "DOWNLOADING $fname ($(Format-MB $b.size)) from $url ..."
+        Download-StreamToFile $url $dest ([double]$b.size) $null
+        $gotSha = Get-FileSha256 $dest
+        $wantSha = ([string]$b.sha256).ToLowerInvariant()
+        Write-Output "SHA256 got=$gotSha want=$wantSha match=$($gotSha -eq $wantSha)"
+        if ($gotSha -ne $wantSha) { throw "SHA-256 mismatch!" }
+        Extract-ZipOverwrite $dest $RootDir
+        Remove-Item -LiteralPath $dest -Force -ErrorAction SilentlyContinue
+        $jar1 = Join-Path $GameDir "mods\hogwarts_core-1.0.0.jar"
+        $jar2 = Join-Path $GameDir "mods\hogwarts_tooltip-1.0.0.jar"
+        if (-not ((Test-Path -LiteralPath $jar1) -and (Test-Path -LiteralPath $jar2))) {
+            throw "Extracted JARs missing!"
+        }
+        Write-Output "TEST DOWNLOAD CORE OK! hogwarts_core=$((Get-Item $jar1).Length) bytes, hogwarts_tooltip=$((Get-Item $jar2).Length) bytes"
+        exit 0
+    }
+
     # ============================================================================
     # Dark Hogwarts WinForms GUI
     # ============================================================================
@@ -813,6 +885,9 @@ try {
     function Add-Log([string]$Msg) {
         $ts = Get-Date -Format "HH:mm:ss"
         $txtLog.AppendText("[$ts] $Msg`r`n")
+        $txtLog.SelectionStart = $txtLog.TextLength
+        $txtLog.ScrollToCaret()
+        [System.Windows.Forms.Application]::DoEvents()
     }
 
     function Set-Status([string]$Msg, $Color) {
@@ -913,44 +988,11 @@ try {
     }
 
     function Download-FileWithProgress([string]$Url, [string]$DestPath, [double]$ExpectedSize, [string]$Label) {
-        $dir = Split-Path -Parent $DestPath
-        if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
-        $wc = New-Object System.Net.WebClient
-        $wc.Headers.Add("User-Agent", $UserAgent)
-        $script:dlDone = $false
-        $script:dlError = $null
-        $script:dlBytes = 0L
-        $script:dlTotal = [long]$ExpectedSize
-        $t0 = [System.Diagnostics.Stopwatch]::StartNew()
-
-        $regProg = Register-ObjectEvent -InputObject $wc -EventName DownloadProgressChanged -Action {
-            $script:dlBytes = $EventArgs.BytesReceived
-            if ($EventArgs.TotalBytesToReceive -gt 0) {
-                $script:dlTotal = $EventArgs.TotalBytesToReceive
-            }
-        }
-        $regDone = Register-ObjectEvent -InputObject $wc -EventName DownloadFileCompleted -Action {
-            if ($EventArgs.Error) { $script:dlError = $EventArgs.Error }
-            $script:dlDone = $true
-        }
-        try {
-            $wc.DownloadFileAsync([Uri]$Url, $DestPath)
-            while (-not $script:dlDone) {
-                $tot = if ($script:dlTotal -gt 0) { $script:dlTotal } else { 1 }
-                $pct = [Math]::Min(100, [Math]::Max(0, [int](($script:dlBytes * 100.0) / $tot)))
-                $spd = ($script:dlBytes / 1048576.0) / [Math]::Max(0.1, $t0.Elapsed.TotalSeconds)
-                $progress.Value = $pct
-                Set-Status ("Скачивание ${Label}: " + (Format-MB $script:dlBytes) + " / " + (Format-MB $tot) + " ($pct%, " + ("{0:N1}" -f $spd) + " MB/s)") $colBlue
-                [System.Windows.Forms.Application]::DoEvents()
-                Start-Sleep -Milliseconds 60
-            }
-            if ($script:dlError) { throw $script:dlError }
-        } finally {
-            Unregister-Event -SourceIdentifier $regProg.Name -ErrorAction SilentlyContinue
-            Unregister-Event -SourceIdentifier $regDone.Name -ErrorAction SilentlyContinue
-            Remove-Job -Id $regProg.Id -Force -ErrorAction SilentlyContinue
-            Remove-Job -Id $regDone.Id -Force -ErrorAction SilentlyContinue
-            $wc.Dispose()
+        Download-StreamToFile $Url $DestPath $ExpectedSize {
+            param($doneBytes, $totBytes, $pctVal, $spdMbs)
+            $progress.Value = $pctVal
+            Set-Status ("Скачивание ${Label}: " + (Format-MB $doneBytes) + " / " + (Format-MB $totBytes) + " ($pctVal%, " + ("{0:N1}" -f $spdMbs) + " MB/s)") $colBlue
+            [System.Windows.Forms.Application]::DoEvents()
         }
     }
 
