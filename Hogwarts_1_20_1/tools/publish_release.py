@@ -86,6 +86,8 @@ def fetch_prev_thirdparty_entry() -> dict | None:
             prev_manifest = json.loads(r.read().decode("utf-8"))
         tp = prev_manifest.get("bundles", {}).get("thirdparty_mods")
         if tp:
+            if tp.get("url"):
+                return dict(tp)
             tp_asset = next((a for a in assets if a["name"] == tp["file"]), None)
             if tp_asset:
                 tp = dict(tp)
