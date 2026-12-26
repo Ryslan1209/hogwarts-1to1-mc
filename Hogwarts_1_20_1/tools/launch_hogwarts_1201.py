@@ -298,22 +298,15 @@ def build_command(
 
     ram_gb = max(2, min(16, int(ram_gb)))
     jvm_args = [f"-Xms1G", f"-Xmx{ram_gb}G", "-XX:+UseG1GC"]
-    seen_jvm = set()
     for item in meta.get("arguments", {}).get("jvm", []):
         if isinstance(item, str):
-            val = expand(item)
-            if val not in seen_jvm:
-                jvm_args.append(val)
-                seen_jvm.add(val)
+            jvm_args.append(expand(item))
         elif _allowed(item):
             vs = item.get("values", item.get("value", []))
             if isinstance(vs, str):
                 vs = [vs]
             for v in vs:
-                val = expand(v)
-                if val not in seen_jvm:
-                    jvm_args.append(val)
-                    seen_jvm.add(val)
+                jvm_args.append(expand(v))
 
     game_args = []
     for item in meta.get("arguments", {}).get("game", []):

@@ -6,7 +6,9 @@ param(
     [switch]$CheckOnly,
     [switch]$DryRun,
     [switch]$TestGui,
-    [switch]$TestDownloadCore
+    [switch]$TestDownloadCore,
+    [switch]$TestLaunch,
+    [switch]$PlayNow
 )
 
 $ErrorActionPreference = "Stop"
@@ -474,16 +476,13 @@ function Build-LaunchArgs($EnvInfo, [int]$RamGb, [string]$PlayerName, [bool]$Qui
     $argsOut.Add("-Xms1G")
     $argsOut.Add("-Xmx${ramClamped}G")
     $argsOut.Add("-XX:+UseG1GC")
-    $seenJvm = @{}
     foreach ($item in $meta.JvmArgsDef) {
         if ($item -is [string]) {
-            $v = Expand-Vars $item
-            if (-not $seenJvm.ContainsKey($v)) { $argsOut.Add($v); $seenJvm[$v] = $true }
+            $argsOut.Add((Expand-Vars $item))
         } elseif (Test-RuleAllowed $item) {
             $vals = if ($item.values) { $item.values } else { $item.value }
             foreach ($x in @($vals)) {
-                $v = Expand-Vars ([string]$x)
-                if (-not $seenJvm.ContainsKey($v)) { $argsOut.Add($v); $seenJvm[$v] = $true }
+                $argsOut.Add((Expand-Vars ([string]$x)))
             }
         }
     }
@@ -508,8 +507,10 @@ function Build-LaunchArgs($EnvInfo, [int]$RamGb, [string]$PlayerName, [bool]$Qui
 }
 
 function Quote-Arg([string]$A) {
-    if ($A -match '[\s"]') {
-        return '"' + ($A -replace '"', '\"') + '"'
+    if ($A -match '[\s";]') {
+        $esc = $A -replace '"', '\"'
+        if ($esc.EndsWith('\')) { $esc += '\' }
+        return '"' + $esc + '"'
     }
     return $A
 }
@@ -580,6 +581,72 @@ try {
         }
         $launchArgs = Build-LaunchArgs $envInfo 6 "HarryPlayer" $true
         Write-Output "NATIVE DRY-RUN OK, args=$($launchArgs.Count)"
+        exit 0
+    }
+
+    if ($TestLaunch) {
+        $envInfo = Detect-Environment "" ""
+        if (-not $envInfo.Ok) { throw ($envInfo.Errors -join "; ") }
+        Prepare-GameOptions $false "ComplementaryReimagined_r5.5.1.zip"
+        $launchArgs = Build-LaunchArgs $envInfo 6 "HarryPlayer" $true
+        $ao = @($launchArgs | Where-Object { $_ -eq "--add-opens" }).Count
+        $ae = @($launchArgs | Where-Object { $_ -eq "--add-exports" }).Count
+        Write-Output "JVM CHECK: --add-opens=$ao --add-exports=$ae total_args=$($launchArgs.Count)"
+        if ($ao -lt 2 -or $ae -lt 2) { throw "Missing repeated --add-opens/--add-exports!" }
+        if (-not (Test-Path -LiteralPath $LogDir)) { New-Item -ItemType Directory -Path $LogDir -Force | Out-Null }
+        $logOut = Join-Path $LogDir "test_launch_stdout.log"
+        $logErr = Join-Path $LogDir "test_launch_stderr.log"
+        Remove-Item $logOut, $logErr -Force -ErrorAction SilentlyContinue
+        $argLine = ($launchArgs | ForEach-Object { Quote-Arg $_ }) -join " "
+        $proc = Start-Process -FilePath $envInfo.Java -ArgumentList $argLine -WorkingDirectory $GameDir -WindowStyle Hidden -RedirectStandardOutput $logOut -RedirectStandardError $logErr -PassThru
+        $alive = $true
+        for ($i = 0; $i -lt 60; $i++) {
+            Start-Sleep -Milliseconds 100
+            if ($proc.HasExited) { $alive = $false; break }
+        }
+        $stdout = if (Test-Path $logOut) { Get-Content $logOut -Raw -ErrorAction SilentlyContinue } else { "" }
+        $stderr = if (Test-Path $logErr) { Get-Content $logErr -Raw -ErrorAction SilentlyContinue } else { "" }
+        if (-not $alive) {
+            Write-Output "TEST LAUNCH EXITED EARLY code=$($proc.ExitCode)"
+            if ($stderr) { Write-Output "STDERR: $stderr" }
+            if ($stdout) { Write-Output "STDOUT: $stdout" }
+            exit 1
+        }
+        Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue
+        $hasBoot = ($stdout -match "ModLauncher|BootstrapLauncher|loading|FML") -or ($stderr -match "ModLauncher|BootstrapLauncher|FML")
+        $hasMainErr = ($stderr -match "Could not find or load main class") -or ($stdout -match "Could not find or load main class")
+        Write-Output "TEST LAUNCH ALIVE AFTER 6s! pid=$($proc.Id) hasBoot=$hasBoot hasMainErr=$hasMainErr"
+        Write-Output "STDOUT HEAD: $($stdout.Substring(0, [Math]::Min(450, $stdout.Length)))"
+        if ($hasMainErr) { exit 1 }
+        Remove-Item $logOut, $logErr -Force -ErrorAction SilentlyContinue
+        exit 0
+    }
+
+    if ($PlayNow) {
+        $settings = Load-JsonFile $SettingsFile
+        $mcOvr = if ($settings -and $settings.mc_dir) { [string]$settings.mc_dir } else { "" }
+        $jOvr = if ($settings -and $settings.java_path) { [string]$settings.java_path } else { "" }
+        $envInfo = Detect-Environment $mcOvr $jOvr
+        if (-not $envInfo.Ok) { throw ($envInfo.Errors -join "`r`n") }
+        $ramNum = if ($settings -and $settings.ram_gb) { [int]$settings.ram_gb } else { 6 }
+        $player = if ($settings -and $settings.player_name) { [string]$settings.player_name } else { "HarryPlayer" }
+        $shOn = [bool]($settings -and $settings.shaders)
+        $shPack = if ($settings -and $settings.shader_pack) { [string]$settings.shader_pack } else { "ComplementaryReimagined_r5.5.1.zip" }
+        $qp = if ($settings -and $null -ne $settings.quickplay) { [bool]$settings.quickplay } else { $true }
+        Prepare-GameOptions $shOn $shPack
+        $launchArgs = Build-LaunchArgs $envInfo $ramNum $player $qp
+        $argLine = ($launchArgs | ForEach-Object { Quote-Arg $_ }) -join " "
+        if (-not (Test-Path -LiteralPath $LogDir)) { New-Item -ItemType Directory -Path $LogDir -Force | Out-Null }
+        $logOut = Join-Path $LogDir "client_stdout.log"
+        $logErr = Join-Path $LogDir "client_stderr.log"
+        $proc = Start-Process -FilePath $envInfo.Java -ArgumentList $argLine -WorkingDirectory $GameDir -WindowStyle Hidden -RedirectStandardOutput $logOut -RedirectStandardError $logErr -PassThru
+        Start-Sleep -Milliseconds 2500
+        if ($proc.HasExited) {
+            $errTxt = if (Test-Path $logErr) { (Get-Content $logErr -Raw -ErrorAction SilentlyContinue) } else { "" }
+            $outTxt = if (Test-Path $logOut) { (Get-Content $logOut -Raw -ErrorAction SilentlyContinue) } else { "" }
+            throw "Minecraft завершился сразу (код $($proc.ExitCode)).`r`n$errTxt`r`n$outTxt"
+        }
+        Write-Output "LAUNCHED Forge 1.20.1 ($($envInfo.ForgeName)) pid=$($proc.Id) log=$logOut"
         exit 0
     }
 
@@ -1106,10 +1173,26 @@ try {
             $argLine = ($launchArgs | ForEach-Object { Quote-Arg $_ }) -join " "
             if (-not (Test-Path -LiteralPath $LogDir)) { New-Item -ItemType Directory -Path $LogDir -Force | Out-Null }
             $logOut = Join-Path $LogDir "client_stdout.log"
+            $logErr = Join-Path $LogDir "client_stderr.log"
             Add-Log "Запуск Minecraft Forge 1.20.1 ($($e.ForgeName), RAM=${ramNum} GB, шейдеры=$($chkShaders.Checked))..."
             Set-Status "Запуск Minecraft Forge 1.20.1..." $colGreen
-            $proc = Start-Process -FilePath $e.Java -ArgumentList $argLine -WorkingDirectory $GameDir -RedirectStandardOutput $logOut -RedirectStandardError (Join-Path $LogDir "client_stderr.log") -PassThru
-            Add-Log "Клиент запущен (PID=$($proc.Id))! Это окно можно свернуть."
+            $proc = Start-Process -FilePath $e.Java -ArgumentList $argLine -WorkingDirectory $GameDir -WindowStyle Hidden -RedirectStandardOutput $logOut -RedirectStandardError $logErr -PassThru
+            for ($i = 0; $i -lt 25; $i++) {
+                Start-Sleep -Milliseconds 100
+                [System.Windows.Forms.Application]::DoEvents()
+                if ($proc.HasExited) { break }
+            }
+            if ($proc.HasExited) {
+                $errTxt = if (Test-Path $logErr) { Get-Content $logErr -Raw -ErrorAction SilentlyContinue } else { "" }
+                $outTxt = if (Test-Path $logOut) { Get-Content $logOut -Raw -ErrorAction SilentlyContinue } else { "" }
+                $tail = (($errTxt + "`r`n" + $outTxt).Trim())
+                if ($tail.Length -gt 1200) { $tail = $tail.Substring(0, 1200) }
+                Add-Log "ОШИБКА: процесс Java завершился (код $($proc.ExitCode)):`r`n$tail"
+                Set-Status "Minecraft не запустился (код $($proc.ExitCode)). См. лог ниже." $colRed
+                [System.Windows.Forms.MessageBox]::Show("Minecraft завершился сразу (код $($proc.ExitCode)):`r`n`r`n$tail", "Ошибка запуска Minecraft", "OK", "Error") | Out-Null
+            } else {
+                Add-Log "Клиент успешно запущен (PID=$($proc.Id))! Через 10–30 сек появится окно Minecraft."
+            }
         } catch {
             Write-ErrorLog $_.ToString()
             Add-Log "ОШИБКА запуска: $($_.Exception.Message)"
