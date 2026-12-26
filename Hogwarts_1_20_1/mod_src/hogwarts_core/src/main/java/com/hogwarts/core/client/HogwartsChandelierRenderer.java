@@ -15,6 +15,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
 
 public class HogwartsChandelierRenderer implements BlockEntityRenderer<HogwartsChandelierBlockEntity> {
     private static final ResourceLocation IRON_TEX =
@@ -31,6 +32,19 @@ public class HogwartsChandelierRenderer implements BlockEntityRenderer<HogwartsC
     @Override
     public int getViewDistance() {
         return 160;
+    }
+
+    @Override
+    public boolean shouldRenderOffScreen(HogwartsChandelierBlockEntity be) {
+        return true;
+    }
+
+    @Override
+    public boolean shouldRender(HogwartsChandelierBlockEntity be, Vec3 camPos) {
+        double dx = (be.getBlockPos().getX() + 0.5) - camPos.x;
+        double dy = (be.getBlockPos().getY() + 0.5) - camPos.y;
+        double dz = (be.getBlockPos().getZ() + 0.5) - camPos.z;
+        return (dx * dx + dy * dy + dz * dz) < (160.0 * 160.0);
     }
 
     @Override

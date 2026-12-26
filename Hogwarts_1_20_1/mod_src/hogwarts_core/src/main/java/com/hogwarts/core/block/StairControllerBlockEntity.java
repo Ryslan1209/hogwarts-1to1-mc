@@ -95,6 +95,20 @@ public class StairControllerBlockEntity extends BlockEntity {
             setUpperGate(sl, pivot, dB, false);
             return;
         }
+        // Under ROTATE_NEVER_PLACE (ScrollValue=2), the staircase stays a live ControlledContraptionEntity
+        // when docked, so check the bearing's Running + Angle NBT first (falling back to block check when idle).
+        BlockEntity bearingBe = sl.getBlockEntity(pivot.below());
+        if (bearingBe != null) {
+            CompoundTag btag = bearingBe.saveWithoutMetadata();
+            if (btag.getBoolean("Running")) {
+                float norm = ((btag.getFloat("Angle") % 360.0f) + 360.0f) % 360.0f;
+                boolean dockA = (norm < 12.0f || norm > 348.0f);
+                boolean dockB = (Math.abs(norm - 90.0f) < 12.0f || Math.abs(norm - 270.0f) < 12.0f);
+                setUpperGate(sl, pivot, dA, dockA && !dockB);
+                setUpperGate(sl, pivot, dB, dockB && !dockA);
+                return;
+            }
+        }
         boolean dockA = isDockedAt(sl, pivot, dA);
         boolean dockB = isDockedAt(sl, pivot, dB);
         setUpperGate(sl, pivot, dA, dockA && !dockB);

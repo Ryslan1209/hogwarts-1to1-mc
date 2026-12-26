@@ -311,6 +311,11 @@ def build_entrance_hall_and_courtyard(w: WorldBuilder) -> list[tuple[int, int, i
     for z in (-37, -32, -27):
         w.put(-15, 82, z, "decorative_blocks:dark_oak_support[facing=east,horizontal=big,vertical=big,up=true]")
         w.put(15, 82, z, "decorative_blocks:dark_oak_support[facing=west,horizontal=big,vertical=big,up=true]")
+    # Warm ceiling-wash light pool so the Entrance Hall coffered ceiling reads crisply
+    for lx in (-12, -6, 0, 6, 12):
+        for lz in (-39, -32, -25):
+            if w.get(lx, 81, lz) == "minecraft:air":
+                w.put(lx, 81, lz, "minecraft:light[level=14]")
 
     # ---- C. Entrance Hall Floor (Y=64): Honed Flagstones + Royal Processional Cross Runner ----
     for x in range(-15, 16):
@@ -645,35 +650,14 @@ def _build_great_hall_shell_and_roof(w: WorldBuilder) -> None:
     w.put(0, 133, cz, "minecraft:gold_block")
     w.put(0, 134, cz, "minecraft:lightning_rod[facing=up]")
 
-    # 7. 11 Monumental Dark-Oak Hammerbeam Timber Roof Trusses (Y=79..91 — framing the flat open sky!)
-    truss_zs = [-50, -56, -62, -68, -74, -80, -86, -92, -98, -104, -110]
-    for tz in truss_zs:
+    # 7. Wall-engaged Gothic stone corbels & sconces on solid piers (X=±15) — ZERO beams crossing the living Enchanted Sky!
+    pier_zs = [-53, -59, -65, -77, -83, -89, -95, -101]
+    for pz in pier_zs:
         for side in (-1, 1):
-            # Carved Gothic stone corbel on wall (X=±15, Y=79..80)
-            w.put(side * 15, 79, tz, LIME_CARVED)
-            w.put(side * 15, 80, tz, LIME_CARVED)
-            w.put(side * 15, 81, tz, "decorative_blocks:dark_oak_beam[axis=y]")
-            # Horizontal dark-oak hammerbeam jutting inward (X=±15..±11, Y=82)
-            for d in range(11, 16):
-                w.put(side * d, 82, tz, "decorative_blocks:dark_oak_beam[axis=x]")
-            # Curved timber arch brace underneath hammerbeam
+            w.put(side * 15, 79, pz, LIME_CARVED)
+            w.put(side * 15, 80, pz, LIME_CARVED)
             face = "east" if side < 0 else "west"
-            w.put(side * 14, 81, tz, f"decorative_blocks:dark_oak_support[facing={face},horizontal=big,vertical=big,up=true]")
-            w.put(side * 12, 81, tz, f"decorative_blocks:dark_oak_support[facing={face},horizontal=small,vertical=big,up=true]")
-            # Vertical carved queen-post rising from hammerbeam tip (X=±11, Y=83..87)
-            for y in range(83, 88):
-                w.put(side * 11, y, tz, "decorative_blocks:dark_oak_beam[axis=y]")
-            # Small gilded pendant lantern hanging from tip of each hammerbeam!
-            w.put(side * 11, 81, tz, "minecraft:lantern[hanging=true]")
-            # Open Gothic arch spandrel ribs sloping gracefully below flat sky Y=93 (stopping at |x|>=4!)
-            for d in range(4, 16):
-                ry = min(91, 93 - int(round(d * 0.55)))
-                w.put(side * d, ry, tz, "minecraft:dark_oak_planks" if d % 2 == 0 else "decorative_blocks:dark_oak_beam[axis=x]")
-        # Central collar beam & carved keystone boss (keeps center view of flat living sky 100% open!)
-        for x in range(-7, 8):
-            w.put(x, 89, tz, "decorative_blocks:dark_oak_beam[axis=x]")
-        w.put(0, 88, tz, LIME_CARVED)
-        w.put(0, 90, tz, LIME_CARVED)
+            w.put(side * 15, 81, pz, f"hogwarts_core:hogwarts_wall_sconce[facing={face}]")
 
 
 def _build_great_hall_windows_doors_fireplace(w: WorldBuilder) -> None:
@@ -978,20 +962,25 @@ def _build_great_hall_floor_tables_and_dais(w: WorldBuilder) -> None:
                 w.put(x_west if idx % 2 == 0 else x_east, 66, z, "supplementaries:goblet")
 
     # ---- E. 20 SOARING 3-BLOCK-TALL HERALDIC HOUSE CREST BANNERS! ----
-    # 16 banners hanging directly from the dark-oak hammerbeam trusses above each House's table (Y=79..81)
-    banner_zs = [-56, -68, -80, -92]
-    banner_cols = [
-        ("gryffindor", -11),
-        ("hufflepuff", -5),
-        ("ravenclaw",   5),
-        ("slytherin",  11),
+    # 16 banners mounted flush on the solid stone piers (X=±15, Y=76..78) so the living Enchanted Sky stays 100% beam-free!
+    west_pier_banners = [
+        (-53, "gryffindor"), (-59, "hufflepuff"), (-65, "gryffindor"), (-77, "hufflepuff"),
+        (-83, "gryffindor"), (-89, "hufflepuff"), (-95, "gryffindor"), (-101, "hufflepuff"),
     ]
-    for house, bx in banner_cols:
+    east_pier_banners = [
+        (-53, "ravenclaw"), (-59, "slytherin"), (-65, "ravenclaw"), (-77, "slytherin"),
+        (-83, "ravenclaw"), (-89, "slytherin"), (-95, "ravenclaw"), (-101, "slytherin"),
+    ]
+    for bz, house in west_pier_banners:
         blk = f"hogwarts_core:house_banner_{house}"
-        for bz in banner_zs:
-            w.put(bx, 81, bz, f"{blk}[facing=south,part=top]")
-            w.put(bx, 80, bz, f"{blk}[facing=south,part=middle]")
-            w.put(bx, 79, bz, f"{blk}[facing=south,part=bottom]")
+        w.put(-15, 78, bz, f"{blk}[facing=east,part=top]")
+        w.put(-15, 77, bz, f"{blk}[facing=east,part=middle]")
+        w.put(-15, 76, bz, f"{blk}[facing=east,part=bottom]")
+    for bz, house in east_pier_banners:
+        blk = f"hogwarts_core:house_banner_{house}"
+        w.put(15, 78, bz, f"{blk}[facing=west,part=top]")
+        w.put(15, 77, bz, f"{blk}[facing=west,part=middle]")
+        w.put(15, 76, bz, f"{blk}[facing=west,part=bottom]")
 
     # 4 Grand House Crest Banners flanking the High Table North Apse Wall (Z=-111, Y=76..78)!
     for house, bx in [("gryffindor", -13), ("hufflepuff", -10), ("ravenclaw", 10), ("slytherin", 13)]:

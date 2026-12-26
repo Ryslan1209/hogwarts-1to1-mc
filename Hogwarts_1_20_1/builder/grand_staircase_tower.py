@@ -314,6 +314,9 @@ def _carve_lancet_window(w: WorldBuilder, wall: str, u: int, y0: int, y1: int, g
                         w.put(x, y, z, glass)
                     else:
                         w.put(x, y, z, "create:ornate_iron_window")
+                elif depth == 18 and y in FLOORS:
+                    # Solid stone floor bridging gallery (depth=17) seamlessly to glass (depth=19) — ZERO floor holes!
+                    w.put(x, y, z, LIME_CARVED)
                 else:
                     w.clear(x, y, z, x, y, z)
     # Stone sill beneath window
@@ -570,42 +573,36 @@ def build_interior_shell_and_galleries(w: WorldBuilder) -> None:
         if w.get(lx, 69, lz) == "minecraft:air":
             w.put(lx, 69, lz, "minecraft:light[level=15]")
 
-    # Finished Flat Coffered Gothic Ceiling (Y=135..139 — cleanly above Floor 7 lancet windows Y=122..134!)
+    # Clean, Bright, 100% Flat Coffered Hogwarts Limestone Ceiling (Y=135..137 — above Floor 7 windows Y=122..134!)
     w.clear(IN_MIN, 130, IN_MIN, IN_MAX, 141, IN_MAX)
-    # 1) Carved perimeter cornice at Y=135 (facing inward)
+    # 1) Carved perimeter cornice at Y=135 (facing inward) & shallow 1-block coffer ribs (NOT crossing (0,135,0)!)
     for u in range(IN_MIN, IN_MAX + 1):
         w.put(IN_MIN, 135, u, f"{CUT_LIME_STAIR}[facing=west,half=top]")
         w.put(IN_MAX, 135, u, f"{CUT_LIME_STAIR}[facing=east,half=top]")
         if u not in (IN_MIN, IN_MAX):
             w.put(u, 135, IN_MIN, f"{CUT_LIME_STAIR}[facing=north,half=top]")
             w.put(u, 135, IN_MAX, f"{CUT_LIME_STAIR}[facing=south,half=top]")
-    # 2) Flat outer coffered ceiling deck at Y=137 (+ deepslate backing at Y=138), recessed central 11x11 coffer at Y=139!
+    for x in range(IN_MIN + 1, IN_MAX):
+        for z in range(IN_MIN + 1, IN_MAX):
+            if x in (-12, -6, 6, 12) or z in (-12, -6, 6, 12):
+                w.put(x, 135, z, f"{CUT_LIME_SLAB}[type=top]")
+    # 2) 100% Flat continuous bright limestone ceiling deck at Y=136 + solid deepslate roof seal at Y=137!
     for x in range(IN_MIN, IN_MAX + 1):
         for z in range(IN_MIN, IN_MAX + 1):
-            in_coffer = abs(x) <= 5 and abs(z) <= 5
-            on_fascia = (max(abs(x), abs(z)) == 6)
-            on_rib = (x in (-11, 0, 11)) or (z in (-11, 0, 11)) or (max(abs(x), abs(z)) == 17)
-            if in_coffer:
-                w.put(x, 139, z, LIME_CARVED if (x == 0 or z == 0 or abs(x) == abs(z)) else WAINSCOT)
-                w.put(x, 140, z, "minecraft:deepslate_tiles")
-            else:
-                w.put(x, 137, z, LIME_CARVED if (on_rib or on_fascia) else WAINSCOT)
-                w.put(x, 138, z, LIME_CARVED if on_fascia else "minecraft:deepslate_tiles")
-                if on_fascia:
-                    w.put(x, 139, z, "minecraft:deepslate_tiles")
-                if on_rib and not on_fascia:
-                    w.put(x, 136, z, LIME_CARVED)
-    # 3) Coffer perimeter molding at Y=136 & sculpted central keystone boss at (0, 138, 0)
-    for ox in range(-6, 7):
-        for oz in range(-6, 7):
-            if max(abs(ox), abs(oz)) == 6:
-                w.put(ox, 136, oz, LIME_CARVED)
-    for ox in (-1, 0, 1):
-        for oz in (-1, 0, 1):
-            w.put(ox, 138, oz, LIME_CARVED)
-    w.put(0, 138, 0, "minecraft:gold_block")
-    # Monumental Custom 3D Gothic Chandelier (seamless interlocked chain rises straight to (0, 138, 0)!)
-    w.put(0, 131, 0, "hogwarts_core:hogwarts_chandelier[grand=true]")
+            on_rib = (x in (-12, -6, 6, 12)) or (z in (-12, -6, 6, 12))
+            on_rim = (max(abs(x), abs(z)) == 17)
+            in_medallion = (abs(x) <= 1 and abs(z) <= 1)
+            w.put(x, 136, z, LIME_CARVED if (on_rib or on_rim or in_medallion) else CUT_LIME)
+            w.put(x, 137, z, "minecraft:deepslate_tiles")
+    # Sculpted central gold rosette directly anchoring the Grand Chandelier chain!
+    w.put(0, 136, 0, "minecraft:gold_block")
+    # 3) Warm upper-ceiling illumination at Y=134 (above floating candles Y<=132 & chandelier Y=130)
+    for lx in (-15, -9, -3, 3, 9, 15):
+        for lz in (-15, -9, -3, 3, 9, 15):
+            if w.get(lx, 134, lz) == "minecraft:air":
+                w.put(lx, 134, lz, "minecraft:light[level=15]")
+    # Monumental Custom 3D Gothic Chandelier (5 blocks open air Y=131..135; seamless chain seats flush into (0,136,0)!)
+    w.put(0, 130, 0, "hogwarts_core:hogwarts_chandelier[grand=true]")
 
 
 # ============================================================================
@@ -705,10 +702,10 @@ def _build_create_moving_staircase(
             w.put(x, y0, z, CUT_LIME)
             w.put(x, y0 + 1, z, "minecraft:red_carpet")
         if abs(x - px) >= 3:
-            for dz in (-2, 2):
-                z = pz + dz
-                w.put(x, y0, z, CUT_LIME)
-                w.put(x, y0 + 1, z, "minecraft:stone_brick_wall")
+            # Atrium-facing balustrade ONLY (keep outer corner open for full 3x3 plaza deck!)
+            z = pz - sz * 2
+            w.put(x, y0, z, CUT_LIME)
+            w.put(x, y0 + 1, z, "minecraft:stone_brick_wall")
         # Clear gallery railing where approach enters gallery at x = sx * 14!
         for dz in (-1, 0, 1):
             w.clear(sx * 14, y0 + 1, pz + dz, sx * 14, y0 + 4, pz + dz)
@@ -722,14 +719,23 @@ def _build_create_moving_staircase(
             w.put(x, y0, z, CUT_LIME)
             w.put(x, y0 + 1, z, "minecraft:red_carpet")
         if abs(z - pz) >= 3:
-            for dx in (-2, 2):
-                x = px + dx
-                w.put(x, y0, z, CUT_LIME)
-                w.put(x, y0 + 1, z, "minecraft:stone_brick_wall")
+            # Atrium-facing balustrade ONLY (keep outer corner open for full 3x3 plaza deck!)
+            x = px - sx * 2
+            w.put(x, y0, z, CUT_LIME)
+            w.put(x, y0 + 1, z, "minecraft:stone_brick_wall")
         # Clear gallery railing where approach enters gallery at z = sz * 14!
         for dx in (-1, 0, 1):
             w.clear(px + dx, y0 + 1, sz * 14, px + dx, y0 + 4, sz * 14)
             w.put(px + dx, y0 + 1, sz * 14, "minecraft:red_carpet")
+
+    # Fill the entire 3x3 outer corner landing plaza cleanly (ZERO floor holes beside pivot!)
+    cx0, cx1 = min(px + sx * 2, sx * 13), max(px + sx * 2, sx * 13)
+    cz0, cz1 = min(pz + sz * 2, sz * 13), max(pz + sz * 2, sz * 13)
+    for x in range(cx0, cx1 + 1):
+        for z in range(cz0, cz1 + 1):
+            w.put(x, y0, z, CUT_LIME)
+            w.put(x, y0 + 1, z, "minecraft:red_carpet")
+            w.clear(x, y0 + 2, z, x, y0 + 4, z)
 
     # Mount ADDRESSED Brass Stair Switch medallions (direct O(1) BlockEntity pointer to StairController!)
     # Placed at LOWER pier AND BOTH UPPER balcony entrance piers so players can call the stairs from ANY landing!
@@ -768,7 +774,7 @@ def _build_create_moving_staircase(
         {
             "Running": Byte(0),
             "Angle": Float(0.0),
-            "ScrollValue": Int(0),  # RotationMode.ROTATE_PLACE (disassembles to solid blocks when paused!)
+            "ScrollValue": Int(2),  # RotationMode.ROTATE_NEVER_PLACE (ZERO disassembly / ZERO vanish flicker on dock!)
         },
     )
 

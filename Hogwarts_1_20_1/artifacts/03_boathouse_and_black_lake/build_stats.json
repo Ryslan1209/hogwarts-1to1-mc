@@ -1,8 +1,8 @@
 {
-  "blocks": 128860578,
-  "sparse_blocks": 1004375,
-  "block_entities": 715,
-  "entities": 681,
+  "blocks": 128912495,
+  "sparse_blocks": 1060050,
+  "block_entities": 783,
+  "entities": 686,
   "chunks": 22908,
   "region_files": 36,
   "entity_region_files": 14,
@@ -19,11 +19,11 @@
     32
   ],
   "tower_portraits": 140,
-  "verified_paintings": 145,
+  "verified_paintings": 150,
   "moving_staircases": 6,
   "boathouse_bfs_steps": 146,
   "bfs_routes_passed": "64/64 + Boathouse->Spawn (146 steps)",
-  "great_hall_candles": 209,
+  "great_hall_candles": 210,
   "great_hall_portraits": 6,
   "house_tables": 4,
   "knights": 4,
@@ -40,14 +40,42 @@
   "highland_pines": 1150,
   "underwater_landmarks": 3,
   "aquatic_mobs": 454,
-  "panes": 812,
-  "iron_bars": 13,
-  "walls": 1287,
+  "gryffindor_beds": 10,
+  "gryffindor_girls_beds": 5,
+  "gryffindor_boys_beds": 5,
+  "gryffindor_portraits": 5,
+  "gryffindor_height_range": "Y=44..195",
+  "gryffindor_bfs_tiles": 1395,
+  "gryffindor_beds_verified": 10,
+  "gryffindor_portraits_verified": 5,
+  "gryffindor_lights": {
+    "common_room": {
+      "walkable": 404,
+      "min": 10,
+      "avg": 11.3,
+      "max": 14
+    },
+    "girls_dorm": {
+      "walkable": 399,
+      "min": 9,
+      "avg": 10.98,
+      "max": 14
+    },
+    "boys_dorm": {
+      "walkable": 394,
+      "min": 9,
+      "avg": 11.02,
+      "max": 14
+    }
+  },
+  "panes": 860,
+  "iron_bars": 18,
+  "walls": 1278,
   "custom_lights": {
-    "hogwarts_core:hogwarts_chandelier": 6,
-    "hogwarts_core:gothic_candelabra": 32,
+    "hogwarts_core:hogwarts_chandelier": 9,
+    "hogwarts_core:gothic_candelabra": 36,
     "hogwarts_core:courtyard_brazier": 19,
-    "hogwarts_core:hogwarts_wall_sconce": 56
+    "hogwarts_core:hogwarts_wall_sconce": 98
   },
   "lighting_zones": {
     "spawn": 11,

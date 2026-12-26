@@ -1,0 +1,40 @@
+{
+  "chunks": 22908,
+  "block_entities": 755,
+  "red_bed_blocks": 20,
+  "notice_boards": 1,
+  "gryffindor_hourglasses": [
+    [
+      -48,
+      127,
+      0
+    ]
+  ],
+  "gryffindor_bfs_tiles": 1456,
+  "gryffindor_lights": {
+    "common_room": {
+      "walkable": 369,
+      "min": 9,
+      "avg": 11.28,
+      "max": 14
+    },
+    "dormitories": {
+      "walkable": 331,
+      "min": 9,
+      "avg": 11.42,
+      "max": 14
+    },
+    "observatory": {
+      "walkable": 391,
+      "min": 9,
+      "avg": 10.97,
+      "max": 14
+    }
+  },
+  "custom_lights_be": {
+    "hogwarts_core:hogwarts_chandelier": 9,
+    "hogwarts_core:gothic_candelabra": 39,
+    "hogwarts_core:courtyard_brazier": 25,
+    "hogwarts_core:hogwarts_wall_sconce": 72
+  }
+}

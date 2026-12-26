@@ -30,6 +30,7 @@ sys.path.insert(0, str(HERE))
 
 from anvil_writer import WorldBuilder, parse_blockstate
 from boathouse_and_lake import HAGRID_LANTERN, build_boathouse_and_black_lake
+from gryffindor_tower import build_gryffindor_tower
 from grand_staircase_tower import (
     PORTRAIT_CATALOG,
     _can_hang_painting,
@@ -362,7 +363,33 @@ def verify_connections_and_roof(w: WorldBuilder) -> None:
         for z in range(-20, 21):
             if w.get(x, 143, z) == "minecraft:air":
                 raise RuntimeError(f"Missing tower roof corner deck at {(x, 143, z)}")
-    print("  [OK] Connections & roof audit: 0 disconnected glass panes, 0 disconnected iron bars, 0 roof corner gaps!")
+    # Verify 0 window-shaft floor holes at depth=18 across all 8 Tower floors!
+    win_holes = []
+    for fy in (64, 72, 80, 88, 96, 104, 112, 120):
+        for u in range(-17, 18):
+            for x, z in ((u, -18), (u, 18), (-18, u), (18, u)):
+                if w.get(x, fy, z) == "minecraft:air" and w.get(x, fy + 1, z) == "minecraft:air":
+                    win_holes.append((x, fy, z))
+    if win_holes:
+        raise RuntimeError(f"Window-shaft floor holes detected ({len(win_holes)}): {win_holes[:10]}")
+    # Verify 0 staircase 3x3 outer-corner floor holes & ROTATE_NEVER_PLACE (ScrollValue=2) on all 6 bearings!
+    corner_holes = []
+    bad_bearings = []
+    for px, y0, pz in ((-9, 72, 9), (9, 80, -9), (-9, 88, 9), (9, 96, -9), (-9, 104, 9), (9, 112, -9)):
+        xs = range(-13, -10) if px < 0 else range(11, 14)
+        zs = range(11, 14) if pz > 0 else range(-13, -10)
+        for x in xs:
+            for z in zs:
+                if w.get(x, y0, z) == "minecraft:air":
+                    corner_holes.append((x, y0, z))
+        brg = w.block_entities.get((px, y0 - 1, pz))
+        if not brg or int(brg.get("ScrollValue", -1)) != 2:
+            bad_bearings.append(((px, y0 - 1, pz), brg.get("ScrollValue") if brg else None))
+    if corner_holes:
+        raise RuntimeError(f"Staircase outer-corner floor holes detected ({len(corner_holes)}): {corner_holes[:10]}")
+    if bad_bearings:
+        raise RuntimeError(f"Bearings not set to ROTATE_NEVER_PLACE (ScrollValue=2): {bad_bearings}")
+    print("  [OK] Connections & roof audit: 0 disconnected glass panes, 0 disconnected iron bars, 0 roof corner gaps, 0 window floor holes, 0 stair corner holes, 6/6 bearings ROTATE_NEVER_PLACE!")
 
 
 def verify_aquatic_mobs_safe(w: WorldBuilder) -> int:
@@ -413,7 +440,34 @@ def verify_lighting_and_chandeliers(w: WorldBuilder) -> dict:
     sky_bes = [p for p, be in w.block_entities.items() if str(be.get("id", "")) == "hogwarts_core:enchanted_ceiling"]
     if sky_bes != [(0, 93, 78)]:
         raise RuntimeError(f"Expected exact 1 enchanted_ceiling master BE at (0, 93, 78), got {sky_bes}")
-    print(f"  [OK] Flat Enchanted Sky audit: {len(sky_blocks)} blocks all at Y=93, 1 master BE at (0, 93, 78), 0 broken chains!")
+    # 0c. Assert ZERO beams/planks/supports/obstructions beneath the Great Hall Enchanted Sky (X=-14..14, Y=82..92, Z=45..111)
+    sky_allowed = {"minecraft:air", "hogwarts_core:floating_candle", "minecraft:light"}
+    sky_obstructions = []
+    for x in range(-14, 15):
+        for y in range(82, 93):
+            for z in range(45, 112):
+                spec = w.get(x, y, z)
+                if spec.split("[", 1)[0] not in sky_allowed:
+                    sky_obstructions.append(((x, y, z), spec))
+    if sky_obstructions:
+        raise RuntimeError(f"Great Hall sky obstructed by {len(sky_obstructions)} blocks below Y=93: {sky_obstructions[:10]}")
+    # 0d. Assert Grand Staircase Tower flat bright limestone ceiling at Y=136 (-17..+17) + clear chandelier mount!
+    tower_ceil_allowed = {"create:cut_limestone_bricks", "hogwarts_core:hogwarts_limestone_carved", "minecraft:gold_block"}
+    tower_ceil_bad = []
+    for x in range(-17, 18):
+        for z in range(-17, 18):
+            spec = w.get(x, 136, z)
+            if spec.split("[", 1)[0] not in tower_ceil_allowed:
+                tower_ceil_bad.append(((x, 136, z), spec))
+    if tower_ceil_bad:
+        raise RuntimeError(f"Grand Staircase Tower Y=136 ceiling invalid ({len(tower_ceil_bad)}): {tower_ceil_bad[:10]}")
+    if w.get(0, 130, 0) != "hogwarts_core:hogwarts_chandelier[grand=true]":
+        raise RuntimeError(f"Grand Staircase Tower chandelier missing at (0,130,0): {w.get(0, 130, 0)}")
+    for cy in range(131, 136):
+        if w.get(0, cy, 0) != "minecraft:air":
+            raise RuntimeError(f"Grand Staircase Tower chandelier chain path obstructed at (0,{cy},0): {w.get(0, cy, 0)}")
+    print(f"  [OK] Flat Enchanted Sky audit: {len(sky_blocks)} blocks all at Y=93, 1 master BE at (0, 93, 78), 0 beams underneath, 0 broken chains!")
+    print("  [OK] Grand Staircase Tower flat limestone ceiling audit: 35x35 solid at Y=136, gold rosette (0,136,0), clear chandelier chain Y=131..135!")
     # 1. No dark_oak_slab chandelier remnants
     slab_remnants = []
     for x in range(-4, 5):
@@ -567,6 +621,247 @@ def verify_lighting_and_chandeliers(w: WorldBuilder) -> dict:
     return {"custom_lights": custom_lights, "lighting_zones": zones}
 
 
+def verify_gryffindor_tower_canonical(w: WorldBuilder) -> dict:
+    """Post-mirror strict canonical audit for Object #4 (Gryffindor Tower):
+    1) 10/10 paired scarlet four-poster canopy beds: 5 on 1st Dorm Floor (Girls', Y=133) +
+       5 on 2nd Dorm Floor (Boys', Y=145), each with 4 grounded dark_oak_fence posts supporting red_wool canopy!
+    2) ZERO floating wall sconces, banners, notice board, or curtains (solid backing verified behind facing!),
+       ZERO invalid `vertical=middle` curtains, and ALL dark_oak_tables explicitly declare leg_1..leg_4!
+    3) Zero-jump walking BFS: Fat Lady (-19,120,0) -> Common Room (Y=120) -> Spiral Turret A ->
+       Girls' Dorm (Y=132) AND Spiral Turret B -> Boys' Dorm (Y=144)!
+    4) Interactive Notice Board, Gryffindor Hourglass, >=4 valid portraits & 3 chandeliers with clear chain air!
+    5) 3D BlockLight >= 9 across Common Room (Y=121), Girls' Dorm (Y=133), and Boys' Dorm (Y=145)!
+    """
+    # 1. Bed pairing & 4-poster canopy structure check
+    beds = {p: v for p, v in w.blocks.items() if v.startswith("minecraft:red_bed")}
+    fdir = {"north": (0, -1), "south": (0, 1), "east": (1, 0), "west": (-1, 0)}
+    foots = 0
+    heads = 0
+    girls_beds = 0
+    boys_beds = 0
+    bad_beds = []
+    for (x, y, z), spec in beds.items():
+        _, props = parse_blockstate(spec)
+        part = props.get("part")
+        facing = props.get("facing")
+        if part == "foot":
+            foots += 1
+            if y == 133:
+                girls_beds += 1
+            elif y == 145:
+                boys_beds += 1
+            dx, dz = fdir[facing]
+            sx, sz = (-dz, dx)
+            hx, hz = x + dx, z + dz
+            mate = beds.get((hx, y, hz), "")
+            _, mprops = parse_blockstate(mate)
+            if mprops.get("part") != "head" or mprops.get("facing") != facing:
+                bad_beds.append(((x, y, z), "missing_head", mate))
+                continue
+            # Check all 4 grounded corner posts & red_wool canopy
+            for sign in (-1, 1):
+                for bx, bz in ((x, z), (hx, hz)):
+                    px, pz = bx + sx * sign, bz + sz * sign
+                    for py in (y, y + 1, y + 2):
+                        if not w.get(px, py, pz).startswith("minecraft:dark_oak_fence"):
+                            bad_beds.append(((x, y, z), f"missing_post_{(px, py, pz)}", w.get(px, py, pz)))
+                    if not w.get(px, y + 3, pz).startswith("minecraft:red_wool"):
+                        bad_beds.append(((x, y, z), f"missing_canopy_{(px, y+3, pz)}", w.get(px, y + 3, pz)))
+            for bx, bz in ((x, z), (hx, hz)):
+                if not w.get(bx, y + 3, bz).startswith("minecraft:red_wool"):
+                    bad_beds.append(((x, y, z), f"missing_center_canopy_{(bx, y+3, bz)}", w.get(bx, y + 3, bz)))
+        elif part == "head":
+            heads += 1
+    if bad_beds or foots != 10 or heads != 10 or girls_beds != 5 or boys_beds != 5:
+        raise RuntimeError(
+            f"Gryffindor bed/canopy audit FAILED: foots={foots}, heads={heads}, "
+            f"girls={girls_beds}, boys={boys_beds}, bad={bad_beds[:6]}"
+        )
+
+    # 2. Zero floating wall-attached decor & valid furniture blockstates inside Gryffindor Tower
+    def is_solid_back(spec: str) -> bool:
+        if spec == "minecraft:air":
+            return False
+        bn = spec.split("[", 1)[0]
+        return not any(k in bn for k in ("_glass", "curtain", "sconce", "banner", "light", "candle", "chandelier", "bars", "fence", "carpet"))
+
+    floating = []
+    bad_curtains = []
+    bad_tables = []
+    for (x, y, z), spec in w.blocks.items():
+        if not (-54 <= x <= -20 and 119 <= y <= 156 and -18 <= z <= 18):
+            continue
+        bn, props = parse_blockstate(spec)
+        if bn in ("hogwarts_core:hogwarts_wall_sconce", "hogwarts_core:house_banner_gryffindor", "hogwarts_core:gryffindor_notice_board", "another_furniture:red_curtain"):
+            fc = props.get("facing")
+            if fc in fdir:
+                dx, dz = fdir[fc]
+                back = w.get(x - dx, y, z - dz)
+                if not is_solid_back(back):
+                    floating.append(((x, y, z), bn, fc, back))
+        if bn == "another_furniture:red_curtain" and props.get("vertical") not in ("up", "down"):
+            bad_curtains.append(((x, y, z), spec))
+        if bn == "another_furniture:dark_oak_table":
+            for lk in ("leg_1", "leg_2", "leg_3", "leg_4"):
+                if lk not in props:
+                    bad_tables.append(((x, y, z), spec))
+                    break
+    if floating or bad_curtains or bad_tables:
+        raise RuntimeError(
+            f"Gryffindor decor audit FAILED: floating={floating[:8]}, "
+            f"bad_curtains={bad_curtains[:6]}, bad_tables={bad_tables[:6]}"
+        )
+
+    # 3. Check Notice Board, Hourglass, chandeliers & >=4 living portraits
+    assert any(v.startswith("hogwarts_core:gryffindor_notice_board") for p, v in w.blocks.items() if p[0] <= -25 and p[1] >= 120), \
+        "Missing Gryffindor Notice Board in Common Room!"
+    assert w.get(-48, 127, 0) == "hogwarts_core:gryffindor_hourglass", \
+        f"Missing Gryffindor Hourglass on mantelpiece: {w.get(-48, 127, 0)}"
+    for cy, top_y in ((126, 131), (137, 142), (148, 153)):
+        if not w.get(-37, cy, 0).startswith("hogwarts_core:hogwarts_chandelier"):
+            raise RuntimeError(f"Missing Gryffindor chandelier at (-37,{cy},0): {w.get(-37, cy, 0)}")
+        for ay in range(cy + 1, top_y):
+            if w.get(-37, ay, 0) != "minecraft:air":
+                raise RuntimeError(f"Gryffindor chandelier chain blocked at (-37,{ay},0): {w.get(-37, ay, 0)}")
+    gf_portraits = [
+        e for e in w.entities
+        if str(e["id"]) == "minecraft:painting" and -50 <= int(e["TileX"]) <= -24 and 120 <= int(e["TileY"]) <= 155
+    ]
+    if len(gf_portraits) < 4:
+        raise RuntimeError(f"Too few living portraits in Gryffindor Tower: {len(gf_portraits)}")
+
+    # 4. Walking BFS from Fat Lady threshold (-19,120,0) -> Common Room -> Turret A (Girls' Y=132) -> Turret B (Boys' Y=144)
+    walk_mats = {
+        "minecraft:dark_oak_planks", "minecraft:red_wool", "minecraft:yellow_terracotta",
+        "create:cut_limestone_bricks", "hogwarts_core:hogwarts_limestone",
+        "hogwarts_core:hogwarts_limestone_carved", "hogwarts_core:carpeted_limestone_stair",
+        "minecraft:stone_bricks",
+    }
+    pass_feet = {"minecraft:air", "minecraft:red_carpet", "minecraft:yellow_carpet", "minecraft:light"}
+
+    def walkable(x: int, y: int, z: int) -> bool:
+        b0 = w.get(x, y, z).split("[", 1)[0]
+        if b0 not in walk_mats:
+            return False
+        b1 = w.get(x, y + 1, z).split("[", 1)[0]
+        b2 = w.get(x, y + 2, z).split("[", 1)[0]
+        return b1 in pass_feet and b2 in pass_feet
+
+    start = (-19, 120, 0)
+    if not walkable(*start):
+        raise RuntimeError(f"Gryffindor BFS start blocked: {start}")
+    q = deque([start])
+    seen = {start}
+    while q:
+        cx, cy, cz = q.popleft()
+        for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            nx, nz = cx + dx, cz + dz
+            if not (-55 <= nx <= -18 and -18 <= nz <= 18):
+                continue
+            for dy in (-1, 0, 1):
+                ny = cy + dy
+                if not (119 <= ny <= 146):
+                    continue
+                np_ = (nx, ny, nz)
+                if np_ not in seen and walkable(nx, ny, nz):
+                    hi_y = max(cy, ny)
+                    if w.get(cx, hi_y + 2, cz).split("[", 1)[0] in pass_feet or dy == 0:
+                        seen.add(np_)
+                        q.append(np_)
+
+    reached_cr = any(p[1] == 120 and p[0] <= -45 and abs(p[2]) <= 3 for p in seen)
+    reached_girls = any(p[1] == 132 and -42 <= p[0] <= -30 and -7 <= p[2] <= 7 for p in seen)
+    reached_boys = any(p[1] == 144 and -42 <= p[0] <= -30 and -7 <= p[2] <= 7 for p in seen)
+    if not (reached_cr and reached_girls and reached_boys):
+        raise RuntimeError(
+            f"Gryffindor BFS FAILED: common_room={reached_cr}, girls_dorm={reached_girls}, "
+            f"boys_dorm={reached_boys} (visited={len(seen)})"
+        )
+
+    # 5. 3D BlockLight BFS across Gryffindor Tower interior (X=-53..-18, Y=119..155, Z=-17..17)
+    LIGHT_EMIT = {
+        "hogwarts_core:hogwarts_chandelier": 15, "hogwarts_core:gothic_candelabra": 15,
+        "hogwarts_core:courtyard_brazier": 15, "hogwarts_core:hogwarts_wall_sconce": 15,
+        "hogwarts_core:gryffindor_notice_board": 5, "another_furniture:red_lamp": 15,
+        "minecraft:campfire": 15, "supplementaries:fire_pit": 15, "supplementaries:candle_holder_yellow": 9,
+        "minecraft:glowstone": 15, "minecraft:lantern": 15,
+    }
+    opaque_kw = ("limestone", "bricks", "planks", "stone", "deepslate", "wool", "terracotta", "wainscot", "gold_block", "bookshelf", "barrel")
+
+    def is_trans(spec: str) -> bool:
+        if spec == "minecraft:air":
+            return True
+        bn = spec.split("[", 1)[0]
+        if bn in ("minecraft:light", "minecraft:iron_bars", "minecraft:stone_brick_wall", "minecraft:deepslate_tile_wall", "minecraft:dark_oak_fence", "create:ornate_iron_window"):
+            return True
+        if any(k in bn for k in ("_slab", "_stair", "_carpet", "candle", "lantern", "sconce", "brazier", "chandelier", "glass", "banner", "curtain", "lamp", "sofa", "stool", "chair", "table", "drawer", "bed", "globe", "book", "goblet", "cake", "hourglass", "campfire", "fire_pit", "notice_board", "checker")):
+            return True
+        return not any(k in bn for k in opaque_kw)
+
+    light: dict[tuple[int, int, int], int] = {}
+    lq = deque()
+    for (x, y, z), spec in w.blocks.items():
+        if not (-53 <= x <= -18 and 119 <= y <= 155 and -17 <= z <= 17):
+            continue
+        bn, props = parse_blockstate(spec)
+        lv = int(props.get("level", "15")) if bn == "minecraft:light" else LIGHT_EMIT.get(bn, 0)
+        if lv > 0 and light.get((x, y, z), 0) < lv:
+            light[(x, y, z)] = lv
+            lq.append(((x, y, z), lv))
+    while lq:
+        (x, y, z), lv = lq.popleft()
+        if lv <= 1:
+            continue
+        nlv = lv - 1
+        for dx, dy, dz in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)):
+            nx, ny, nz = x + dx, y + dy, z + dz
+            if not (-53 <= nx <= -18 and 119 <= ny <= 155 and -17 <= nz <= 17):
+                continue
+            if not is_trans(w.get(nx, ny, nz)):
+                continue
+            if light.get((nx, ny, nz), 0) < nlv:
+                light[(nx, ny, nz)] = nlv
+                lq.append(((nx, ny, nz), nlv))
+
+    gf_lights = {}
+    gf_fails = []
+    for zname, yf, min_req in (("common_room", 121, 9), ("girls_dorm", 133, 9), ("boys_dorm", 145, 9)):
+        vals = []
+        dark = []
+        for x in range(-48, -25):
+            for z in range(-11, 12):
+                if abs(x + 37) + abs(z) > 16:
+                    continue
+                if w.get(x, yf - 1, z) != "minecraft:air" and w.get(x, yf, z) == "minecraft:air":
+                    lv = light.get((x, yf, z), 0)
+                    vals.append(lv)
+                    if lv < min_req:
+                        dark.append((x, z, lv))
+        mn = min(vals) if vals else 0
+        avg = round(sum(vals) / len(vals), 2) if vals else 0.0
+        mx = max(vals) if vals else 0
+        print(f"    [LIGHT] Gryffindor {zname}: walkable={len(vals)}, min={mn}, avg={avg}, max={mx}, below_{min_req}={len(dark)}")
+        if dark:
+            gf_fails.append(f"{zname}: {len(dark)} dark (<{min_req}), sample={dark[:8]}")
+        gf_lights[zname] = {"walkable": len(vals), "min": mn, "avg": avg, "max": mx}
+    if gf_fails:
+        raise RuntimeError("Gryffindor lighting FAILED:\n  - " + "\n  - ".join(gf_fails))
+
+    print(
+        f"  [OK] Object #4 Gryffindor Tower canonical audit PASSED! BFS={len(seen)} tiles "
+        f"(Common Room + Spiral A->Girls' Dorm + Spiral B->Boys' Dorm), 5+5 four-poster canopy beds, "
+        f"{len(gf_portraits)} portraits, 0 floating decor, Notice Board & Hourglass OK!"
+    )
+    return {
+        "gryffindor_bfs_tiles": len(seen),
+        "gryffindor_beds_verified": 10,
+        "gryffindor_girls_beds": 5,
+        "gryffindor_boys_beds": 5,
+        "gryffindor_portraits_verified": len(gf_portraits),
+        "gryffindor_lights": gf_lights,
+    }
+
+
 def build_hogwarts() -> dict:
     w = WorldBuilder(default_biome="minecraft:taiga")
 
@@ -590,9 +885,12 @@ def build_hogwarts() -> dict:
     print("\n=== OBJECT #2: Entrance Hall & Great Hall (APPROVED) ===")
     gh_stats = build_entrance_hall_and_great_hall(w)
 
-    # ---- OBJECT #3: BOATHOUSE, VAST BLACK LAKE & CLIFFSIDE ASCENT (IN REVIEW) ----
+    # ---- OBJECT #3: BOATHOUSE, VAST BLACK LAKE & CLIFFSIDE ASCENT (APPROVED) ----
     print("\n=== OBJECT #3: Boathouse, Vast Black Lake & Cliffside Staircase Ascent ===")
     bh_stats = build_boathouse_and_black_lake(w)
+
+    # ---- OBJECT #4: GRYFFINDOR TOWER, COMMON ROOM, DORMS & OBSERVATORY (IN REVIEW) ----
+    gf_stats = build_gryffindor_tower(w)
 
     # ---- CANONICAL VARIANT A Z-MIRROR (z_new = -z_old: Black Lake South +Z!) ----
     print("\n=== Z-MIRROR -> CANONICAL VARIANT A (z_new = -z_old) ===")
@@ -619,6 +917,7 @@ def build_hogwarts() -> dict:
     verify_connections_and_roof(w)
     light_stats = verify_lighting_and_chandeliers(w)
     aq_safe = verify_aquatic_mobs_safe(w)
+    gf_audit = verify_gryffindor_tower_canonical(w)
 
     out_world = ROOT / "game_instance" / "saves" / "Hogwarts_1to1"
     print(f"\nWriting canonical Minecraft 1.20.1 world to {out_world}...")
@@ -639,6 +938,8 @@ def build_hogwarts() -> dict:
     stats["bfs_routes_passed"] = f"64/64 + Boathouse->Spawn ({bh_steps} steps)"
     stats.update(gh_stats)
     stats.update(bh_stats)
+    stats.update(gf_stats)
+    stats.update(gf_audit)
     stats.update(conn_stats)
     stats.update(light_stats)
     stats["aquatic_mobs_safe"] = aq_safe
@@ -646,6 +947,9 @@ def build_hogwarts() -> dict:
     art = ROOT / "artifacts" / "03_boathouse_and_black_lake"
     art.mkdir(parents=True, exist_ok=True)
     (art / "build_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    art4 = ROOT / "artifacts" / "04_gryffindor_tower"
+    art4.mkdir(parents=True, exist_ok=True)
+    (art4 / "build_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("HOGWARTS 1:1 CANONICAL BUILT:", json.dumps(stats, ensure_ascii=False))
     return stats
 

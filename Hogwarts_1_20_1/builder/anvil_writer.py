@@ -101,6 +101,10 @@ def mirror_blockstate_z(spec: str) -> str:
         new_props["type"] = "right"
     elif new_props.get("type") == "right":
         new_props["type"] = "left"
+    if new_props.get("horizontal") == "left":
+        new_props["horizontal"] = "right"
+    elif new_props.get("horizontal") == "right":
+        new_props["horizontal"] = "left"
     if "shape" in new_props:
         shape_swap = {
             "inner_left": "inner_right",

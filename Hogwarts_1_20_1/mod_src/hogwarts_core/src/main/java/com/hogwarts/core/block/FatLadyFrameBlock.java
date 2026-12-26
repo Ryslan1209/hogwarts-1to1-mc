@@ -130,7 +130,7 @@ public class FatLadyFrameBlock extends HorizontalDirectionalBlock {
             level.playSound(null, master, SoundEvents.BOOK_PAGE_TURN, SoundSource.BLOCKS, 0.85f, 0.8f);
             if (player != null) {
                 player.sendSystemMessage(Component.literal(
-                        "§d[Полная Дама] §f«Капут Драконис» — верно! Проходите. §7(Гостиная Гриффиндора появится в Объекте №4; чтобы выйти обратно, нажмите ПКМ на портрет.)"));
+                        "§d[Полная Дама] §f«Капут Драконис» — верно! Добро пожаловать в гостиную Гриффиндора! §7(Чтобы выйти обратно на 7-й этаж, нажмите ПКМ на портрет.)"));
             }
         }
     }

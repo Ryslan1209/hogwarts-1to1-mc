@@ -13,9 +13,6 @@ public class EnchantedCeilingBlockEntity extends BlockEntity {
 
     @Override
     public AABB getRenderBoundingBox() {
-        return new AABB(
-                worldPosition.getX() - 20.0, worldPosition.getY() - 4.0, worldPosition.getZ() - 40.0,
-                worldPosition.getX() + 21.0, worldPosition.getY() + 4.0, worldPosition.getZ() + 41.0
-        );
+        return INFINITE_EXTENT_AABB;
     }
 }

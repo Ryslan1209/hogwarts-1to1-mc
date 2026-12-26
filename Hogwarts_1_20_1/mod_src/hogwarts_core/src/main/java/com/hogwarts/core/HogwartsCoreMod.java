@@ -55,6 +55,7 @@ public class HogwartsCoreMod {
                         output.accept(ModBlocks.SORTING_HAT.get());
                         output.accept(ModBlocks.FEAST_PLATTER.get());
                         output.accept(ModBlocks.HOUSE_BANNER_GRYFFINDOR.get());
+                        output.accept(ModBlocks.GRYFFINDOR_NOTICE_BOARD.get());
                         output.accept(ModBlocks.HOUSE_BANNER_HUFFLEPUFF.get());
                         output.accept(ModBlocks.HOUSE_BANNER_RAVENCLAW.get());
                         output.accept(ModBlocks.HOUSE_BANNER_SLYTHERIN.get());

@@ -12,6 +12,7 @@ import com.hogwarts.core.block.FloatingCandleBlock;
 import com.hogwarts.core.block.FloatingCandleBlockEntity;
 import com.hogwarts.core.block.GothicCandelabraBlock;
 import com.hogwarts.core.block.GothicCandelabraBlockEntity;
+import com.hogwarts.core.block.GryffindorNoticeBoardBlock;
 import com.hogwarts.core.block.HagridLanternBlock;
 import com.hogwarts.core.block.HagridLanternBlockEntity;
 import com.hogwarts.core.block.HogwartsChandelierBlock;
@@ -193,6 +194,12 @@ public class ModBlocks {
                     .sound(SoundType.METAL)
                     .strength(1.5f, 5.0f)
                     .lightLevel(s -> 15)));
+
+    public static final RegistryObject<GryffindorNoticeBoardBlock> GRYFFINDOR_NOTICE_BOARD = reg("gryffindor_notice_board",
+            () -> new GryffindorNoticeBoardBlock(BlockBehaviour.Properties.copy(Blocks.DARK_OAK_PLANKS)
+                    .noOcclusion()
+                    .strength(1.5f, 5.0f)
+                    .lightLevel(s -> 5)));
 
     public static final RegistryObject<BlockEntityType<StairControllerBlockEntity>> STAIR_CONTROLLER_BE =
             BLOCK_ENTITIES.register("stair_controller",

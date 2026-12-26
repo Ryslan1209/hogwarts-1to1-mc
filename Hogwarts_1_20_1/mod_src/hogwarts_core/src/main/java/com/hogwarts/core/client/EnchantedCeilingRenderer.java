@@ -12,6 +12,7 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 
@@ -89,6 +90,19 @@ public class EnchantedCeilingRenderer implements BlockEntityRenderer<EnchantedCe
     @Override
     public int getViewDistance() {
         return 256;
+    }
+
+    @Override
+    public boolean shouldRenderOffScreen(EnchantedCeilingBlockEntity be) {
+        return true;
+    }
+
+    @Override
+    public boolean shouldRender(EnchantedCeilingBlockEntity be, Vec3 camPos) {
+        double dx = (be.getBlockPos().getX() + 0.5) - camPos.x;
+        double dy = (be.getBlockPos().getY() + 0.5) - camPos.y;
+        double dz = (be.getBlockPos().getZ() + 0.5) - camPos.z;
+        return (dx * dx + dy * dy + dz * dz) < (256.0 * 256.0);
     }
 
     @Override

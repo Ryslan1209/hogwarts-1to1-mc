@@ -6,8 +6,9 @@
 |---:|---|---|---|---|---|---|
 | 1 | **Башня Парадной лестницы** (`X −22…+22`, `Z −22…+22`, `Y 38…186`, утёс `±64`) | **ПОДТВЕРЖДЕНО (Z-отзеркалено)** | 26.12.2026 | 26.12.2026 | 26.12.2026 | [превью](../previews/01_grand_staircase_tower/) · [readback_validation.json](../artifacts/01_grand_staircase_tower/readback_validation.json) |
 | 2 | **Входной холл и Большой зал** (`X −20…+20`, `Z +21…+116`, `Y 30…126`, спавн `(28, 65, +32)`) | **ПОДТВЕРЖДЕНО (Z-отзеркалено)** | 26.12.2026 | 26.12.2026 | 26.12.2026 | [превью](../previews/02_entrance_and_great_hall/) · [readback_validation.json](../artifacts/02_entrance_and_great_hall/readback_validation.json) |
-| 3 | **Лодочный сарай, Чёрное озеро и скальный спуск** (`X −1280…+1280`, `Z −64…+2048`, `Y −58…134`, глубина `60–80` блоков) | **на проверке (Z-отзеркалено)** | 26.12.2026 | 26.12.2026 | — | [превью](../previews/03_boathouse_and_black_lake/) · [readback_validation.json](../artifacts/03_boathouse_and_black_lake/readback_validation.json) |
-| 4–20 | Далее по очереди в [MASTERPLAN.md](MASTERPLAN.md) | не начато | — | — | — | — |
+| 3 | **Лодочный сарай, Чёрное озеро и скальный спуск** (`X −1280…+1280`, `Z −64…+2048`, `Y −58…134`, глубина `60–80` блоков) | **ПОДТВЕРЖДЕНО (Z-отзеркалено)** | 26.12.2026 | 26.12.2026 | 26.12.2026 | [превью](../previews/03_boathouse_and_black_lake/) · [readback_validation.json](../artifacts/03_boathouse_and_black_lake/readback_validation.json) |
+| 4 | **Башня Гриффиндора** (`X −52…−22`, `Z −15…+15`, `Y 44…195`, `Ø 30`, гостиная `Y=120` → 1 эт. спальня девочек `Y=132` → 2 эт. спальня мальчиков `Y=144`, 2 внешние винтовые башенки) | **на проверке** | 26.12.2026 | 26.12.2026 | — | [readback_validation.json](../artifacts/04_gryffindor_tower/readback_validation.json) |
+| 5–20 | Далее по очереди в [MASTERPLAN.md](MASTERPLAN.md) | не начато | — | — | — | — |
 
 ## Журнал объекта №1 · Башня Парадной лестницы (Forge 1.20.1 + Create + `hogwarts_core`)
 

@@ -78,6 +78,8 @@ public class HogwartsHudOverlay {
         // 4 House Crest Banners
         BLOCK_INFO.put("hogwarts_core:house_banner_gryffindor",
                 new TooltipInfo("Знамя факультета Гриффиндор", "Отвага, храбрость и благородство", 0xFF6464));
+        BLOCK_INFO.put("hogwarts_core:gryffindor_notice_board",
+                new TooltipInfo("Доска объявлений Гриффиндора", "ПКМ — прочитать свежие объявления факультета", 0xFF7D6B));
         BLOCK_INFO.put("hogwarts_core:house_banner_slytherin",
                 new TooltipInfo("Знамя факультета Слизерин", "Амбиции, хитрость и стремление к величию", 0x5AD682));
         BLOCK_INFO.put("hogwarts_core:house_banner_ravenclaw",

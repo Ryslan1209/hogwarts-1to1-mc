@@ -13,9 +13,6 @@ public class HogwartsChandelierBlockEntity extends BlockEntity {
 
     @Override
     public AABB getRenderBoundingBox() {
-        return new AABB(
-                worldPosition.getX() - 4.5, worldPosition.getY() - 2.5, worldPosition.getZ() - 4.5,
-                worldPosition.getX() + 5.5, worldPosition.getY() + 20.0, worldPosition.getZ() + 5.5
-        );
+        return INFINITE_EXTENT_AABB;
     }
 }
