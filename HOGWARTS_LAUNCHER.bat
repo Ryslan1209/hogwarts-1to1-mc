@@ -3,28 +3,22 @@ chcp 65001 >nul
 title Hogwarts 1:1 — Mini-Launcher
 cd /d "%~dp0"
 
-where pythonw >nul 2>nul
-if %ERRORLEVEL%==0 (
-    start "" pythonw "%~dp0Hogwarts_1_20_1\tools\hogwarts_launcher_gui.py"
-    exit /b 0
+set "PS_SCRIPT=%~dp0Hogwarts_1_20_1\tools\hogwarts_launcher.ps1"
+if not exist "%PS_SCRIPT%" (
+    echo [ОШИБКА] Не найден файл "%PS_SCRIPT%"!
+    echo Сначала полностью распакуйте ZIP-архив в обычную папку ^(ПКМ - Извлечь все^), не запускайте прямо из архива.
+    pause
+    exit /b 1
 )
 
-where python >nul 2>nul
-if %ERRORLEVEL%==0 (
-    python "%~dp0Hogwarts_1_20_1\tools\hogwarts_launcher_gui.py"
-    if %ERRORLEVEL% neq 0 pause
+powershell -NoProfile -ExecutionPolicy Bypass -STA -File "%PS_SCRIPT%"
+if %ERRORLEVEL% neq 0 (
+    echo.
+    echo [ОШИБКА] Лаунчер завершился с кодом %ERRORLEVEL%.
+    if exist "%~dp0Hogwarts_1_20_1\launcher_error.log" (
+        echo Подробности в Hogwarts_1_20_1\launcher_error.log:
+        type "%~dp0Hogwarts_1_20_1\launcher_error.log"
+    )
+    pause
     exit /b %ERRORLEVEL%
 )
-
-where py >nul 2>nul
-if %ERRORLEVEL%==0 (
-    py -3 "%~dp0Hogwarts_1_20_1\tools\hogwarts_launcher_gui.py"
-    if %ERRORLEVEL% neq 0 pause
-    exit /b %ERRORLEVEL%
-)
-
-echo [ОШИБКА] Python 3 не найден на этом ПК!
-echo Установите Python 3.10+ с https://www.python.org/downloads/ (отметьте "Add Python to PATH").
-start "" https://www.python.org/downloads/
-pause
-exit /b 1

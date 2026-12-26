@@ -32,12 +32,12 @@ README_INSTALL = """HOGWARTS 1:1 — МИНИ-ЛАУНЧЕР (Minecraft Forge 1.
 ========================================================
 
 ЧТО НУЖНО НА ДРУГОМ ПК:
-1. Windows 10/11
-2. Python 3.10+ (https://www.python.org/downloads/ — отметьте "Add Python to PATH")
-3. Установленный один раз Minecraft Forge 1.20.1 (через любой лаунчер)
+1. Windows 10/11 (Python НЕ нужен!)
+2. Установленный один раз Minecraft Forge 1.20.1 (через любой лаунчер)
 
 КАК УСТАНОВИТЬ И ИГРАТЬ:
-1. Распакуйте этот архив в удобную папку (например, D:\\Hogwarts_1_20_1).
+1. ОБЯЗАТЕЛЬНО распакуйте этот ZIP-архив в обычную папку (ПКМ -> Извлечь все),
+   например D:\\Hogwarts_1_20_1. Не запускайте .bat прямо из архива!
 2. Запустите двойным кликом HOGWARTS_LAUNCHER.bat.
 3. Нажмите «Установить / Обновить с GitHub» — лаунчер сам скачает моды и мир.
 4. Нажмите «ИГРАТЬ В ХОГВАРТС 1:1».
@@ -129,6 +129,7 @@ def main() -> int:
         if (GAME_DIR / "shaderpacks").exists():
             n += add_tree(zf, GAME_DIR / "shaderpacks", "game_instance/shaderpacks")
         for rel in (
+            "tools/hogwarts_launcher.ps1",
             "tools/launch_hogwarts_1201.py",
             "tools/hogwarts_launcher_gui.py",
             "PLAY_HOGWARTS.bat",
@@ -194,6 +195,7 @@ def main() -> int:
         for rel in (
             "HOGWARTS_LAUNCHER.bat",
             "PLAY_HOGWARTS.bat",
+            "tools/hogwarts_launcher.ps1",
             "tools/hogwarts_launcher_gui.py",
             "tools/launch_hogwarts_1201.py",
         ):
