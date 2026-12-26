@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hogwarts_core:block/hogwarts_limestone"
+  }
+}

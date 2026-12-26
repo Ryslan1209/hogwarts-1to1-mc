@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="hogwarts_core"
+version="1.0.0"
+displayName="Hogwarts 1:1 Core"
+description='''
+Authentic Harry Potter Hogwarts blocks, animated moving portraits, floating candles,
+trick vanishing stair steps, interactive Fat Lady portrait door, house point hourglasses,
+and Create Grand Staircase sound & timing controller.
+'''
+
+[[dependencies.hogwarts_core]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.hogwarts_core]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

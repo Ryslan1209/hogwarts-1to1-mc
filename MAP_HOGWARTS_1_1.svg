@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2000 -2000 4000 4200" font-family="Arial, sans-serif">
+<title>Хогвартс 1:1 — генеральный план всей карты (вид сверху, v2 — исправлено)</title>
+<rect x="-2000" y="-2000" width="4000" height="4200" fill="#8aa76a" stroke="none" stroke-width="1"/>
+<line x1="-2000" y1="-2000" x2="-2000" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="-1500" y1="-2000" x2="-1500" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="-1000" y1="-2000" x2="-1000" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="-500" y1="-2000" x2="-500" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="0" y1="-2000" x2="0" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="500" y1="-2000" x2="500" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="1000" y1="-2000" x2="1000" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="1500" y1="-2000" x2="1500" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="2000" y1="-2000" x2="2000" y2="2200" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="-2000" x2="2000" y2="-2000" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="-1500" x2="2000" y2="-1500" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="-1000" x2="2000" y2="-1000" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="-500" x2="2000" y2="-500" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="0" x2="2000" y2="0" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="500" x2="2000" y2="500" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="1000" x2="2000" y2="1000" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="1500" x2="2000" y2="1500" stroke="#6b8552" stroke-width="3"/>
+<line x1="-2000" y1="2000" x2="2000" y2="2000" stroke="#6b8552" stroke-width="3"/>
+<text x="-1992" y="-1980" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">-2000</text>
+<text x="-1992" y="-1974" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">-2000</text>
+<text x="-992" y="-1980" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">-1000</text>
+<text x="-1992" y="-974" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">-1000</text>
+<text x="8" y="-1980" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">0</text>
+<text x="-1992" y="26" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">0</text>
+<text x="1008" y="-1980" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">1000</text>
+<text x="-1992" y="1026" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">1000</text>
+<text x="2008" y="-1980" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">2000</text>
+<text x="-1992" y="2026" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">2000</text>
+<text x="-1992" y="2178" font-size="22" fill="#3f5230" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">2200</text>
+<rect x="-2000" y="-2000" width="4000" height="500" fill="#8f8f8f" stroke="#6d6d6d" stroke-width="2"/>
+<rect x="-2000" y="-2000" width="600" height="4200" fill="#8f8f8f" stroke="#6d6d6d" stroke-width="2"/>
+<rect x="1400" y="-2000" width="600" height="900" fill="#8f8f8f" stroke="#6d6d6d" stroke-width="2"/>
+<text x="0" y="-1660" font-size="40" fill="#4a4a4a" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">ШОТЛАНДСКОЕ НАГОРЬЕ (горы до Y=134)</text>
+<polygon points="-2000,-600 -780,-600 -780,-260 -880,-260 -880,40 -900,40 -900,240 -930,240 -930,430 -930,450 -930,475 -933,500 -962,525 -990,550 -1016,575 -1040,600 -1063,625 -1084,650 -1104,675 -1123,700 -1140,725 -1156,750 -1171,775 -1186,800 -1199,825 -1211,850 -1222,875 -1232,900 -1242,925 -1250,950 -1258,975 -1265,1000 -1271,1025 -1276,1050 -1280,1075 -1284,1100 -1286,1125 -1288,1150 -1290,1175 -1290,1200 -1290,1225 -1288,1250 -1286,1275 -1284,1300 -1280,1325 -1276,1350 -1271,1375 -1265,1400 -1258,1425 -1250,1450 -1242,1475 -1232,1500 -1222,1525 -1211,1550 -1199,1575 -1186,1600 -1171,1625 -1156,1650 -1140,1675 -1123,1700 -1104,1725 -1084,1750 -1063,1775 -1040,1800 -1016,1825 -990,1850 -962,1875 -933,1900 -930,1925 -930,1950 -930,1975 -930,2000 -930,2025 -930,2050 -930,2075 -930,2100 -930,2125 -930,2150 -930,2175 -930,2200 -2000,2200" fill="#2e4d2e" stroke="#1d331d" stroke-width="3"/>
+<text x="-1200" y="120" font-size="58" fill="#d6e6c8" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">ЗАПРЕТНЫЙ ЛЕС</text>
+<text x="-1200" y="170" font-size="28" fill="#d6e6c8" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">(обширный · ~1850×2400)</text>
+<text x="-1400" y="900" font-size="30" fill="#cfe0c0" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Логово Арагога</text>
+<text x="-1150" y="540" font-size="30" fill="#cfe0c0" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Колония кентавров</text>
+<text x="-1600" y="1300" font-size="30" fill="#cfe0c0" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Поляна единорогов</text>
+<text x="-1250" y="90" font-size="26" fill="#cfe0c0" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Древние руины</text>
+<text x="-1500" y="1600" font-size="28" fill="#cfe0c0" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Лес фестралов</text>
+<ellipse cx="0" cy="1200" rx="1250" ry="1000" fill="#2b5b8a" stroke="#1e4060" stroke-width="4"/>
+<text x="0" y="400" font-size="64" fill="#e8f2ff" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">ЧЁРНОЕ ОЗЕРО</text>
+<text x="0" y="458" font-size="30" fill="#d8e8ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">2500×2000 · глубина 60–80 · открытая вода ~2000×1500</text>
+<ellipse cx="-350" cy="900" rx="90" ry="60" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="150" cy="1100" rx="70" ry="48" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="-700" cy="1500" rx="160" ry="100" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="420" cy="1650" rx="100" ry="66" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="-1050" cy="1000" rx="80" ry="54" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="850" cy="900" rx="72" ry="48" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<ellipse cx="-150" cy="1900" rx="110" ry="70" fill="#5d7a3c" stroke="none" stroke-width="1"/>
+<text x="0" y="860" font-size="24" fill="#e8f2ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">5–7 островов</text>
+<text x="700" y="560" font-size="24" fill="#cfe4ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Водопад (вост.)</text>
+<text x="-980" y="1700" font-size="24" fill="#cfe4ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Водопад (СЗ)</text>
+<text x="0" y="2060" font-size="26" fill="#cfe4ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">▽ Деревня русалок (дно)</text>
+<text x="-380" y="660" font-size="22" fill="#cfe4ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">▽ Риф Слизерина</text>
+<rect x="-150" y="-150" width="360" height="330" fill="#9a9a9a" stroke="#555" stroke-width="3"/>
+<rect x="-24" y="-24" width="48" height="48" fill="#7d7d7d" stroke="#444" stroke-width="2"/>
+<text x="0" y="-40" font-size="44" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">Замок Хогвартс</text>
+<rect x="-44" y="30" width="88" height="92" fill="#b0a080" stroke="#555" stroke-width="2"/>
+<text x="0" y="76" font-size="26" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Большой зал</text>
+<rect x="30" y="-60" width="66" height="90" fill="#9a9a9a" stroke="#555" stroke-width="2"/>
+<text x="62" y="-12" font-size="24" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Входной двор</text>
+<rect x="-128" y="-44" width="52" height="82" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="-102" y="0" font-size="20" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Башня Гриффиндора</text>
+<rect x="-160" y="44" width="44" height="72" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="-138" y="80" font-size="18" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Когтевран</text>
+<rect x="92" y="-120" width="52" height="72" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="118" y="-86" font-size="18" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Астрономич. башня</text>
+<rect x="-92" y="-112" width="52" height="62" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="-66" y="-82" font-size="18" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Кабинет Дамблдора</text>
+<rect x="40" y="44" width="70" height="82" fill="#9a9a9a" stroke="#555" stroke-width="2"/>
+<text x="75" y="90" font-size="22" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Часовая башня</text>
+<rect x="-54" y="92" width="82" height="72" fill="#9a9a9a" stroke="#555" stroke-width="2"/>
+<text x="-14" y="128" font-size="24" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Библиотека</text>
+<rect x="-114" y="-44" width="70" height="70" fill="#a0a0a0" stroke="#555" stroke-width="2"/>
+<text x="-78" y="-8" font-size="18" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Квадратный двор</text>
+<rect x="-62" y="128" width="62" height="50" fill="#9a9a9a" stroke="#555" stroke-width="2"/>
+<text x="-30" y="154" font-size="16" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Больничное крыло</text>
+<rect x="-160" y="-92" width="62" height="52" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="-128" y="-68" font-size="18" fill="#eee" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Колокольни</text>
+<rect x="140" y="-34" width="120" height="44" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="200" y="-8" font-size="22" fill="#fff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Виадук</text>
+<rect x="-22" y="170" width="44" height="40" fill="#7a6a55" stroke="#444" stroke-width="2"/>
+<text x="0" y="228" font-size="20" fill="#e8f2ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Лодочный сарай</text>
+<ellipse cx="-600" cy="-70" rx="150" ry="110" fill="#7fb069" stroke="#4a6b3a" stroke-width="3"/>
+<text x="-600" y="-66" font-size="26" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Стадион для квиддича</text>
+<rect x="260" y="-64" width="160" height="120" fill="#7fb069" stroke="#4a6b3a" stroke-width="3"/>
+<text x="340" y="-4" font-size="24" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Теплицы №1–3</text>
+<rect x="-430" y="-340" width="84" height="70" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="-388" y="-306" font-size="24" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Совятня</text>
+<rect x="-900" y="280" width="120" height="100" fill="#7a6a55" stroke="#444" stroke-width="2"/>
+<text x="-840" y="336" font-size="20" fill="#e8f2ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Хижина Хагрида</text>
+<ellipse cx="110" cy="130" rx="32" ry="32" fill="#3e6b2a" stroke="#2a4a1c" stroke-width="2"/>
+<text x="110" y="190" font-size="20" fill="#e8f2ff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Гремучая ива</text>
+<ellipse cx="-780" cy="130" rx="80" ry="80" fill="#8f8f8f" stroke="#555" stroke-width="2"/>
+<text x="-780" y="132" font-size="22" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Круг камней</text>
+<rect x="-74" y="-172" width="148" height="22" fill="#a89070" stroke="#6b5438" stroke-width="2"/>
+<text x="0" y="-196" font-size="22" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Главные ворота</text>
+<line x1="0" y1="-150" x2="0" y2="-560" stroke="#a89070" stroke-width="14"/>
+<polyline points="0 -560 260 -720 500 -860 620 -1000" fill="none" stroke="#a89070" stroke-width="14"/>
+<rect x="500" y="-1300" width="600" height="600" fill="#c2a06a" stroke="#8a6f42" stroke-width="3"/>
+<text x="800" y="-1030" font-size="56" fill="#3a2d18" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">ХОГСМИД</text>
+<text x="800" y="-980" font-size="22" fill="#4a3a20" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Три метлы · Сладкое королевство · Зонко · Кабанья голова</text>
+<rect x="750" y="-1450" width="200" height="150" fill="#8a6f42" stroke="#5d4a28" stroke-width="2"/>
+<text x="850" y="-1385" font-size="24" fill="#fff" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Станция Хогсмид</text>
+<rect x="250" y="-520" width="104" height="84" fill="#8a8a8a" stroke="#555" stroke-width="2"/>
+<text x="302" y="-480" font-size="22" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Визжащая хижина</text>
+<polyline points="1350 -1950 1150 -1700 900 -1500 860 -1450" fill="none" stroke="#5a5a5a" stroke-width="12"/>
+<text x="1150" y="-1800" font-size="26" fill="#333" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Ж/д Хогвартс-экспресс + виадук Гленфиннан</text>
+<rect x="1400" y="1400" width="550" height="550" fill="#c8b898" stroke="#8a6f42" stroke-width="3" opacity="0.95"/>
+<text x="1675" y="1670" font-size="40" fill="#3a2d18" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">КОСОЙ ПЕРЕУЛОК + КИНГС-КРОСС 9¾</text>
+<text x="1675" y="1730" font-size="22" fill="#4a3a20" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Гринготтс · Олливандер · Флориш и Блоттс · Лютный переулок</text>
+<text x="1675" y="1780" font-size="24" fill="#4a3a20" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">(отдельная зона · камин Летучего пороха)</text>
+<rect x="-1980" y="1750" width="520" height="400" fill="#f5f0e6" stroke="#444" stroke-width="2" opacity="0.96"/>
+<text x="-1700" y="1798" font-size="28" fill="#111" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start">ЛЕГЕНДА</text>
+<rect x="-1960" y="1820" width="40" height="40" fill="#9a9a9a" stroke="#555" stroke-width="1"/>
+<text x="-1890" y="1848" font-size="22" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">Замок / камень</text>
+<rect x="-1960" y="1870" width="40" height="40" fill="#2b5b8a" stroke="#1e4060" stroke-width="1"/>
+<text x="-1890" y="1898" font-size="22" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">Чёрное озеро</text>
+<rect x="-1960" y="1920" width="40" height="40" fill="#2e4d2e" stroke="#222" stroke-width="1"/>
+<text x="-1890" y="1948" font-size="22" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">Запретный лес</text>
+<rect x="-1960" y="1970" width="40" height="40" fill="#c2a06a" stroke="#8a6f42" stroke-width="1"/>
+<text x="-1890" y="1998" font-size="22" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">Хогсмид</text>
+<rect x="-1960" y="2020" width="40" height="40" fill="#8f8f8f" stroke="#6d6d6d" stroke-width="1"/>
+<text x="-1890" y="2048" font-size="22" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">Горы / нагорье</text>
+<rect x="-1980" y="1500" width="1000" height="26" fill="#333" stroke="#111" stroke-width="2"/>
+<text x="-1980" y="1550" font-size="20" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">0</text>
+<text x="-1480" y="1550" font-size="20" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">500 блоков</text>
+<text x="-980" y="1550" font-size="20" fill="#111" font-family="Arial, sans-serif" font-weight="normal" text-anchor="start">1000 блоков</text>
+<text x="0" y="2140" font-size="30" fill="#222" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">Вид сверху v2 · сетка 500×500 · масштаб 1:30 · +X восток, +Z юг</text>
+<text x="0" y="2180" font-size="24" fill="#222" font-family="Arial, sans-serif" font-weight="normal" text-anchor="middle">Проверено: озеро↔хижина Хагрида — 0%; лес↔стадион/совятня/круг/хижина — 0% (кроме Лодочного сарая у воды)</text>
+</svg>

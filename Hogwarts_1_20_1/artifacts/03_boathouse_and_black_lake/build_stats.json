@@ -1,0 +1,92 @@
+{
+  "blocks": 128860578,
+  "sparse_blocks": 1004375,
+  "block_entities": 715,
+  "entities": 681,
+  "chunks": 22908,
+  "region_files": 36,
+  "entity_region_files": 14,
+  "chunk_bounds": [
+    -83,
+    82,
+    -7,
+    130
+  ],
+  "canonical_z_mirrored": true,
+  "spawn": [
+    28,
+    65,
+    32
+  ],
+  "tower_portraits": 140,
+  "verified_paintings": 145,
+  "moving_staircases": 6,
+  "boathouse_bfs_steps": 146,
+  "bfs_routes_passed": "64/64 + Boathouse->Spawn (146 steps)",
+  "great_hall_candles": 209,
+  "great_hall_portraits": 6,
+  "house_tables": 4,
+  "knights": 4,
+  "boathouse_boats": 8,
+  "cliff_ascent_delta_y": 27,
+  "waterfall_cells_verified": 1372,
+  "lake_span": "2560x2048",
+  "max_lake_depth": 80,
+  "lake_islands": 7,
+  "kelp_stalks": 91375,
+  "seagrass_plants": 258093,
+  "sea_pickle_clusters": 1282,
+  "bubble_vents": 59,
+  "highland_pines": 1150,
+  "underwater_landmarks": 3,
+  "aquatic_mobs": 454,
+  "panes": 812,
+  "iron_bars": 13,
+  "walls": 1287,
+  "custom_lights": {
+    "hogwarts_core:hogwarts_chandelier": 6,
+    "hogwarts_core:gothic_candelabra": 32,
+    "hogwarts_core:courtyard_brazier": 19,
+    "hogwarts_core:hogwarts_wall_sconce": 56
+  },
+  "lighting_zones": {
+    "spawn": 11,
+    "east_courtyard": {
+      "walkable": 242,
+      "min": 9,
+      "avg": 11.7,
+      "max": 14
+    },
+    "main_doors": {
+      "walkable": 33,
+      "min": 9,
+      "avg": 9.91,
+      "max": 12
+    },
+    "entrance_hall": {
+      "walkable": 584,
+      "min": 9,
+      "avg": 11.35,
+      "max": 14
+    },
+    "tower_foyer": {
+      "walkable": 644,
+      "min": 9,
+      "avg": 11.05,
+      "max": 14
+    },
+    "great_hall": {
+      "walkable": 919,
+      "min": 9,
+      "avg": 9.96,
+      "max": 14
+    },
+    "boathouse_quays": {
+      "walkable": 336,
+      "min": 8,
+      "avg": 10.51,
+      "max": 14
+    }
+  },
+  "aquatic_mobs_safe": 454
+}

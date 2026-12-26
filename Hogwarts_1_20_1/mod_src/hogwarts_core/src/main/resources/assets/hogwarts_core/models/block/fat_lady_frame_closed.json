@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "panel": "hogwarts_core:block/fat_lady_panel",
+    "brass": "hogwarts_core:block/brass_ornate",
+    "particle": "hogwarts_core:block/fat_lady_panel"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        4
+      ],
+      "faces": {
+        "south": {
+          "texture": "#panel"
+        },
+        "north": {
+          "texture": "#panel"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    }
+  ]
+}

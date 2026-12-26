@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "master=false": {
+      "model": "hogwarts_core:block/enchanted_ceiling"
+    },
+    "master=true": {
+      "model": "hogwarts_core:block/enchanted_ceiling"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "chunks_decoded": 169,
+  "nonair_blocks_decoded": 533405,
+  "block_entities": {
+    "create:mechanical_bearing": 6,
+    "create:sequenced_gearshift": 6,
+    "create:motor": 6,
+    "hogwarts_core:stair_controller": 6
+  },
+  "entities": {
+    "minecraft:painting": 130,
+    "create:super_glue": 60,
+    "minecraft:armor_stand": 10
+  },
+  "distinct_block_ids": 89
+}

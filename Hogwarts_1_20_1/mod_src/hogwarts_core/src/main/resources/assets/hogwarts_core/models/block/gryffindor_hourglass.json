@@ -1,0 +1,277 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "brass": "hogwarts_core:block/brass_ornate",
+    "glass": "hogwarts_core:block/hourglass_glass",
+    "gems": "hogwarts_core:block/gems_gryffindor",
+    "particle": "hogwarts_core:block/gems_gryffindor"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        2,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        14,
+        3
+      ],
+      "to": [
+        13,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        2,
+        3.5
+      ],
+      "to": [
+        4.5,
+        14,
+        4.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        2,
+        3.5
+      ],
+      "to": [
+        12.5,
+        14,
+        4.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        2,
+        11.5
+      ],
+      "to": [
+        4.5,
+        14,
+        12.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        2,
+        11.5
+      ],
+      "to": [
+        12.5,
+        14,
+        12.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        5.2,
+        2.2,
+        5.2
+      ],
+      "to": [
+        10.8,
+        7.6,
+        10.8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#gems"
+        },
+        "south": {
+          "texture": "#gems"
+        },
+        "east": {
+          "texture": "#gems"
+        },
+        "west": {
+          "texture": "#gems"
+        },
+        "up": {
+          "texture": "#gems"
+        },
+        "down": {
+          "texture": "#gems"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        7.6,
+        6.5
+      ],
+      "to": [
+        9.5,
+        10.4,
+        9.5
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#gems"
+        },
+        "south": {
+          "texture": "#gems"
+        },
+        "east": {
+          "texture": "#gems"
+        },
+        "west": {
+          "texture": "#gems"
+        },
+        "up": {
+          "texture": "#gems"
+        },
+        "down": {
+          "texture": "#gems"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        2,
+        4.5
+      ],
+      "to": [
+        11.5,
+        14,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glass"
+        },
+        "south": {
+          "texture": "#glass"
+        },
+        "east": {
+          "texture": "#glass"
+        },
+        "west": {
+          "texture": "#glass"
+        },
+        "up": {
+          "texture": "#glass"
+        },
+        "down": {
+          "texture": "#glass"
+        }
+      }
+    }
+  ]
+}

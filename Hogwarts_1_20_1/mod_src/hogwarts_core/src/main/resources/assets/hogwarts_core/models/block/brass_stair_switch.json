@@ -1,0 +1,48 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "medallion": "hogwarts_core:block/brass_stair_switch",
+    "brass": "hogwarts_core:block/brass_ornate",
+    "particle": "hogwarts_core:block/brass_ornate"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        1.5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#medallion",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    }
+  ]
+}

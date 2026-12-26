@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,half=lower": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 180
+    },
+    "facing=north,half=upper": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 180
+    },
+    "facing=east,half=lower": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 270
+    },
+    "facing=east,half=upper": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 270
+    },
+    "facing=south,half=lower": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 0
+    },
+    "facing=south,half=upper": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 0
+    },
+    "facing=west,half=lower": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 90
+    },
+    "facing=west,half=upper": {
+      "model": "hogwarts_core:block/owl_lectern",
+      "y": 90
+    }
+  }
+}

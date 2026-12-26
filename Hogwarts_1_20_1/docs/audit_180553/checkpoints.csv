@@ -1,0 +1,1509 @@
+﻿X;Y;Z;Что проверить;Состояние;Предложение
+-8;68;-17;Флаг;supplementaries:flag_red;Проверить крепление, полотно и ориентацию
+-6;68;-17;Флаг;supplementaries:flag_yellow;Проверить крепление, полотно и ориентацию
+6;68;-17;Флаг;supplementaries:flag_blue;Проверить крепление, полотно и ориентацию
+8;68;-17;Флаг;supplementaries:flag_green;Проверить крепление, полотно и ориентацию
+-6;68;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;68;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;68;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;68;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;68;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;68;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;68;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;68;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-14;73;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;73;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;73;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;73;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;73;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;73;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;73;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;73;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;73;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;73;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;73;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;73;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;73;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;73;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;73;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;73;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;73;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;73;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;73;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;73;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;73;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;73;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;74;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;74;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;74;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;74;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;74;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;74;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;74;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;74;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;74;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;74;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;74;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;74;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;75;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;75;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;75;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;75;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;75;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;75;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;75;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;75;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;75;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;75;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;75;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;75;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-6;76;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;76;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;76;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;76;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;76;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;76;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;76;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;76;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-8;77;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;77;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;77;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;77;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;77;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;77;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;77;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;77;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;77;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;77;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;77;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;77;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;78;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;78;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;78;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;78;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;78;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;78;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;78;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;78;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;78;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;78;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;78;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;78;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;79;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;79;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;79;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;79;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;79;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;79;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;79;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;79;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;79;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;79;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;79;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;79;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;81;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;81;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;81;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;81;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;81;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;81;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;81;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;81;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;81;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;81;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;81;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;81;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;81;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;81;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;81;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-14;81;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;81;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;81;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;81;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;81;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;81;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;81;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;81;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;81;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;81;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;81;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;81;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;81;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;81;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;82;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;82;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;82;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;82;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;82;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;82;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;82;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;82;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;82;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;82;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;82;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;82;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;83;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;83;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;83;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;83;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;83;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;83;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;83;0;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;83;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;83;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;83;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;83;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;83;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-6;84;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;84;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;84;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;84;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;84;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;84;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;84;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;84;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+10;87;-5;Низкое перекрытие;hogwarts_core:floating_candle;Опустить, проверить траекторию
+-14;89;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;89;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;89;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;89;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;89;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;89;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;89;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;89;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;89;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;89;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;89;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;89;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;89;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;89;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;89;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;89;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;89;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;89;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;90;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;90;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;90;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+11;90;-12;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+-19;90;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;90;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+7;90;-6;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+-19;90;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;90;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-6;90;8;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+19;90;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;90;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;90;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;90;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;91;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;91;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;91;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;91;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;91;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;91;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;91;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;91;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;91;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;91;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;91;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-6;92;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;92;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;92;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;92;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;92;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;92;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;92;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;92;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-8;93;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;93;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;93;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;93;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;93;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;93;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;93;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;93;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;93;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;93;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;93;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;94;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;94;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;94;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;94;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;94;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;94;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;94;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;94;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;94;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;94;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;94;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;94;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;95;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;95;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;95;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;95;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;95;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;95;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;95;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;95;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;95;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;95;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;95;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;95;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;97;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;97;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;97;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;97;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;97;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;97;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;97;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;97;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;97;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;97;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;97;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;97;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;97;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;97;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;97;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-14;97;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;97;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;97;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;97;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;97;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;97;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;97;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;97;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;97;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;97;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;97;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;97;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;97;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;97;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;98;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;98;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;98;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;98;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;98;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;98;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;98;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;98;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;98;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;98;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;98;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;98;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;99;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;99;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;99;-19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;99;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;99;-8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;99;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;99;0;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-19;99;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+19;99;8;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-8;99;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+0;99;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+8;99;19;Нет боковых связей;minecraft:orange_stained_glass_pane;Вычислить по соседним блокам
+-6;100;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;100;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;100;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;100;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;100;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;100;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;100;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;100;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-14;105;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;105;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;105;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;105;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;105;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;105;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;105;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;105;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;105;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;105;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;105;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;105;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;105;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;105;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;105;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;105;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;105;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;105;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;106;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;106;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;106;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-4;106;-17;Нет опоры;beautify:lamp_candelabra[facing=south,hanging=false,on=true];Добавить опору
+4;106;-17;Нет опоры;beautify:lamp_candelabra[facing=south,hanging=false,on=true];Добавить опору
+-19;106;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;106;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;106;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;106;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;106;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;106;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;106;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;106;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;106;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;107;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;107;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;107;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;107;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;107;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;107;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;107;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;107;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;107;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;107;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;107;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;107;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-6;108;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;108;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;108;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;108;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;108;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;108;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;108;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;108;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-8;109;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;109;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;109;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;109;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;109;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;109;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;109;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;109;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;109;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;109;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;109;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;109;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;110;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;110;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;110;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;110;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;110;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;110;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;110;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;110;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;110;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;110;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;110;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;110;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;111;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;111;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;111;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+4;111;-10;Низкое перекрытие;hogwarts_core:floating_candle;Опустить, проверить траекторию
+-19;111;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;111;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;111;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;111;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;111;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;111;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-7;111;10;Низкое перекрытие;hogwarts_core:floating_candle;Опустить, проверить траекторию
+-8;111;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;111;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;111;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;113;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;113;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;113;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;113;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;113;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;113;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;113;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;113;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;113;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;113;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;113;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+6;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;113;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;113;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-19;113;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+19;113;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-14;113;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+12;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+13;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;113;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;113;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;113;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;113;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;113;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;113;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;113;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;113;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;113;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;113;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;113;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;113;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;113;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;114;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;114;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;114;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;114;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+12;114;-8;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+19;114;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;114;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;114;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;114;6;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+-19;114;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-9;114;8;Над ковром или перилами;hogwarts_core:floating_candle;Поднять, проверить траекторию
+19;114;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;114;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;114;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;114;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;115;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;115;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;115;-19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;115;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;115;-8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;115;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;115;0;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-19;115;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+19;115;8;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-8;115;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+0;115;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+8;115;19;Нет боковых связей;minecraft:light_blue_stained_glass_pane;Вычислить по соседним блокам
+-6;116;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;116;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;116;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;116;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-13;116;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;116;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;116;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;116;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-14;121;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;121;-17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;121;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;121;-16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;121;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;121;-15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-17;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;121;-14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+7;121;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-13;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-12;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-6;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;-1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;1;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;2;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;3;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;4;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;5;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;7;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;8;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;9;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;10;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-14;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-13;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-12;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-11;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-6;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+14;121;11;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-17;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-16;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-15;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-11;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-10;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-9;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-8;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-7;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-5;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-4;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-3;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-2;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+-1;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+1;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+2;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+3;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+4;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+5;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+7;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+8;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+9;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+10;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+11;121;14;Столбик рядом со стенкой;minecraft:stone_brick_wall;Проверить связи после исправления галерей
+15;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+16;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+17;121;14;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;121;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;121;15;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-14;121;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+14;121;16;Поперечина;minecraft:stone_brick_wall;minecraft:red_carpet
+-14;121;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+14;121;17;Поперечина;minecraft:stone_brick_wall;minecraft:air
+-8;122;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;122;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;122;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;122;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;122;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;122;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;122;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;122;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;122;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;122;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;123;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;123;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;123;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;123;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;123;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-17;123;-2;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+-17;123;2;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+-19;123;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;123;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;123;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;123;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;123;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-6;124;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+6;124;-13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=south];Проверить MIMIC
+-13;124;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;124;-6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+17;124;-4;Флаг;supplementaries:flag_blue;Проверить крепление, полотно и ориентацию
+17;124;-2;Флаг;supplementaries:flag_purple;Проверить крепление, полотно и ориентацию
+17;124;0;Флаг;supplementaries:flag_blue;Проверить крепление, полотно и ориентацию
+17;124;2;Флаг;supplementaries:flag_purple;Проверить крепление, полотно и ориентацию
+17;124;4;Флаг;supplementaries:flag_blue;Проверить крепление, полотно и ориентацию
+-13;124;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=east];Проверить MIMIC
+13;124;6;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=west];Проверить MIMIC
+-6;124;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+6;124;13;Фонарь без записи BE;amendments:wall_lantern[attachment=block,facing=north];Проверить MIMIC
+-8;125;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;125;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;125;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;125;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;125;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-17;125;-2;Флаг;supplementaries:flag_red;Проверить крепление, полотно и ориентацию
+-17;125;2;Флаг;supplementaries:flag_red;Проверить крепление, полотно и ориентацию
+-19;125;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;125;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;125;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;125;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;125;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;126;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;126;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;126;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;126;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;126;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;126;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;126;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;126;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;126;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;126;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;127;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;127;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;127;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;127;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;127;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;127;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;127;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;127;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;127;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;127;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;129;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;129;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;129;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;129;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;129;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;129;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;129;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;129;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;129;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;129;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;130;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;130;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;130;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;130;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;130;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;130;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;130;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;130;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;130;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;130;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;131;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;131;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;131;-19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;131;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;131;-8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-19;131;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+19;131;8;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+-8;131;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;131;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+8;131;19;Нет боковых связей;minecraft:yellow_stained_glass_pane;Вычислить по соседним блокам
+0;134;-2;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+0;134;-1;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+-2;134;0;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+-1;134;0;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+0;134;0;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+1;134;0;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+2;134;0;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+0;134;1;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+0;134;2;Нет боковых связей;minecraft:iron_bars;Вычислить по соседним блокам
+18;89;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;89;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;89;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;90;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;90;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;90;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;91;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;91;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;91;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;92;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;92;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;92;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;93;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;93;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;93;-2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;89;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;89;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;89;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;90;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;90;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;90;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;91;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;91;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;91;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;92;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;92;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;92;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;93;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+19;93;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+20;93;2;Откос у обрыва;minecraft:air;Заделать глухой кладкой либо защитить нишу
+18;93;-1;Верх ворот;minecraft:air;Связать откосы перемычкой
+19;93;-1;Верх ворот;minecraft:air;Связать откосы перемычкой
+20;93;-1;Верх ворот;minecraft:air;Связать откосы перемычкой
+18;93;0;Верх ворот;minecraft:air;Связать откосы перемычкой
+19;93;0;Верх ворот;minecraft:air;Связать откосы перемычкой
+20;93;0;Верх ворот;minecraft:air;Связать откосы перемычкой
+18;93;1;Верх ворот;minecraft:air;Связать откосы перемычкой
+19;93;1;Верх ворот;minecraft:air;Связать откосы перемычкой
+20;93;1;Верх ворот;minecraft:air;Связать откосы перемычкой
+1;81;-9;S1 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-9;81;1;S1 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-1;89;9;S2 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+9;89;-1;S2 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+1;97;-9;S3 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-9;97;1;S3 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-1;105;9;S4 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+9;105;-1;S4 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+1;113;-9;S5 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-9;113;1;S5 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-1;121;9;S6 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+9;121;-1;S6 · ось верхнего торца;minecraft:red_carpet;Сигнал занятости, закрытие трёх дорожек вне сектора вращения
+-17;143;-14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-17;143;-13;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-17;143;13;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-17;143;14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-16;143;-15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-16;143;-14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-16;143;14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-16;143;15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-15;143;-16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-15;143;-15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-15;143;15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-15;143;16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-14;143;-17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-14;143;-16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-14;143;16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-14;143;17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-13;143;-17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+-13;143;17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+13;143;-17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+13;143;17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+14;143;-17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+14;143;-16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+14;143;16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+14;143;17;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+15;143;-16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+15;143;-15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+15;143;15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+15;143;16;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+16;143;-15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+16;143;-14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+16;143;14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+16;143;15;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+17;143;-14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+17;143;-13;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+17;143;13;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели
+17;143;14;Над сводом нет наружного ската;minecraft:air;Плавно довести кровлю к турели

@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="hogwarts_tooltip"
+version="1.0.0"
+displayName="Hogwarts 1:1 Inspector HUD"
+description='''
+Sleek, non-intrusive golden Hogwarts parchment HUD overlay that displays the canonical name
+and interaction hint whenever you look at custom Hogwarts objects, portraits, and landmarks.
+'''
+
+[[dependencies.hogwarts_tooltip]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.hogwarts_tooltip]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="CLIENT"

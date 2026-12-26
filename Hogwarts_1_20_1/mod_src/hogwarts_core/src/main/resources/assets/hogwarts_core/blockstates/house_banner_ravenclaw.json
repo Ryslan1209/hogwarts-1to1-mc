@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=south,part=top": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_top",
+      "y": 0
+    },
+    "facing=west,part=top": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_top",
+      "y": 90
+    },
+    "facing=north,part=top": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_top",
+      "y": 180
+    },
+    "facing=east,part=top": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_top",
+      "y": 270
+    },
+    "facing=south,part=middle": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_middle",
+      "y": 0
+    },
+    "facing=west,part=middle": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_middle",
+      "y": 90
+    },
+    "facing=north,part=middle": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_middle",
+      "y": 180
+    },
+    "facing=east,part=middle": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_middle",
+      "y": 270
+    },
+    "facing=south,part=bottom": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_bottom",
+      "y": 0
+    },
+    "facing=west,part=bottom": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_bottom",
+      "y": 90
+    },
+    "facing=north,part=bottom": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_bottom",
+      "y": 180
+    },
+    "facing=east,part=bottom": {
+      "model": "hogwarts_core:block/house_banner_ravenclaw_bottom",
+      "y": 270
+    }
+  }
+}

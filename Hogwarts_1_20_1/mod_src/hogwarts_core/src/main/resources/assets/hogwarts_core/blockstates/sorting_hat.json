@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hogwarts_core:block/sorting_hat",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hogwarts_core:block/sorting_hat",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "hogwarts_core:block/sorting_hat",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "hogwarts_core:block/sorting_hat",
+      "y": 90
+    }
+  }
+}

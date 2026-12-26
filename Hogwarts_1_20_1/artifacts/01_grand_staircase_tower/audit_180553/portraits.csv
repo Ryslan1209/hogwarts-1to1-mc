@@ -1,0 +1,125 @@
+﻿Этаж;X;Y;Z;Стена;Ширина;Высота;Вариант;Исходный мотив;Подпись HUD
+0;-17;67;-14;Запад;2;3;hogwarts_core:founder_slytherin;Слизерин;Салазар Слизерин
+0;-17;67;-9;Запад;2;2;hogwarts_core:sir_cadogan;Кэдоган;Сэр Кэдоган на белом пони
+0;-17;67;-4;Запад;1;2;hogwarts_core:witch_portrait_1;Когтевран;Живой портрет Хогвартса
+0;-17;67;1;Запад;2;2;hogwarts_core:medieval_noble_2;Снитч;Живой портрет Хогвартса
+0;-17;67;6;Запад;3;2;hogwarts_core:ancient_library;Гримуар;Древняя библиотека Хогвартса
+0;-17;67;11;Запад;2;3;hogwarts_core:headmaster_armando;Феникс;Директор Армандо Диппет
+0;-14;67;-17;Север;2;3;hogwarts_core:founder_gryffindor;Гриффиндор;Годрик Гриффиндор
+0;-14;67;17;Юг;2;2;hogwarts_core:medieval_noble_1;Герб;Живой портрет Хогвартса
+0;-9;67;-17;Север;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+0;-9;67;17;Юг;2;2;hogwarts_core:astronomical_chart;Астролябия;Астрономическая карта звёзд
+0;-4;67;17;Юг;2;3;hogwarts_core:headmaster_albus;Дамблдор;Профессор Альбус Дамблдор
+0;1;67;17;Юг;2;3;hogwarts_core:wizard_scholar_3;Дамблдор;Живой портрет Хогвартса
+0;6;67;17;Юг;1;2;hogwarts_core:witch_portrait_4;Феникс;Живой портрет Хогвартса
+0;11;67;-17;Север;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+0;11;67;17;Юг;4;3;hogwarts_core:hogwarts_castle_dusk;Замок;Замок Хогвартс на закате
+0;17;67;-14;Восток;2;2;hogwarts_core:wizard_scholar_4;Герб;Живой портрет Хогвартса
+0;17;67;-9;Восток;2;3;hogwarts_core:witch_portrait_5;Пуффендуй;Живой портрет Хогвартса
+0;17;67;1;Восток;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+0;17;67;6;Восток;2;3;hogwarts_core:founder_ravenclaw;Когтевран;Кандида Когтевран
+0;17;67;11;Восток;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+1;-17;75;-14;Запад;2;3;hogwarts_core:founder_hufflepuff;Пуффендуй;Пенелопа Пуффендуй
+1;-17;75;-4;Запад;1;2;hogwarts_core:wizard_scholar_2;Арка;Живой портрет Хогвартса
+1;-17;75;6;Запад;2;2;hogwarts_core:witch_portrait_3;Астролябия;Живой портрет Хогвартса
+1;-17;75;11;Запад;1;2;hogwarts_core:medieval_noble_4;Слизерин;Живой портрет Хогвартса
+1;-14;75;-17;Север;2;3;hogwarts_core:witch_portrait_2;Озеро;Живой портрет Хогвартса
+1;-14;75;17;Юг;2;3;hogwarts_core:headmaster_phineas;Зелья;Финеас Найджелус Блэк
+1;-4;75;-17;Север;1;2;hogwarts_core:medieval_noble_3;Гриффиндор;Живой портрет Хогвартса
+1;-4;75;17;Юг;2;3;hogwarts_core:wizard_scholar_5;Феникс;Живой портрет Хогвартса
+1;6;75;17;Юг;2;2;hogwarts_core:witch_portrait_6;Гримуар;Живой портрет Хогвартса
+1;11;75;-17;Север;2;3;hogwarts_core:snowy_owl_perch;Озеро;Почтовая сова в сумерках
+1;11;75;17;Юг;3;2;hogwarts_core:quidditch_skies;Снитч;Квиддич в небе Хогвартса
+1;17;75;-14;Восток;2;3;hogwarts_core:founder_gryffindor;Гриффиндор;Годрик Гриффиндор
+1;17;75;-4;Восток;2;3;hogwarts_core:headmaster_dilys;Арка;Дилис Дервент
+1;17;75;6;Восток;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+1;17;75;11;Восток;2;2;hogwarts_core:medieval_noble_1;Герб;Живой портрет Хогвартса
+2;-17;83;-14;Запад;2;2;hogwarts_core:medieval_noble_2;Снитч;Живой портрет Хогвартса
+2;-17;83;-4;Запад;3;2;hogwarts_core:ancient_library;Гримуар;Древняя библиотека Хогвартса
+2;-17;83;6;Запад;2;3;hogwarts_core:headmaster_armando;Феникс;Директор Армандо Диппет
+2;-17;83;11;Запад;2;2;hogwarts_core:wizard_scholar_4;Герб;Живой портрет Хогвартса
+2;-14;83;-17;Север;2;2;hogwarts_core:astronomical_chart;Астролябия;Астрономическая карта звёзд
+2;-14;83;17;Юг;4;3;hogwarts_core:hogwarts_castle_dusk;Замок;Замок Хогвартс на закате
+2;-4;83;-17;Север;2;3;hogwarts_core:headmaster_albus;Дамблдор;Профессор Альбус Дамблдор
+2;-4;83;17;Юг;2;3;hogwarts_core:founder_slytherin;Слизерин;Салазар Слизерин
+2;6;83;-17;Север;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+2;6;83;17;Юг;2;2;hogwarts_core:sir_cadogan;Кэдоган;Сэр Кэдоган на белом пони
+2;11;83;-17;Север;1;2;hogwarts_core:witch_portrait_4;Феникс;Живой портрет Хогвартса
+2;11;83;17;Юг;1;2;hogwarts_core:witch_portrait_1;Когтевран;Живой портрет Хогвартса
+2;17;83;-14;Восток;2;3;hogwarts_core:witch_portrait_5;Пуффендуй;Живой портрет Хогвартса
+2;17;83;-4;Восток;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+2;17;83;6;Восток;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+2;17;83;11;Восток;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+3;-17;91;-14;Запад;2;3;hogwarts_core:founder_hufflepuff;Пуффендуй;Пенелопа Пуффендуй
+3;-17;91;-4;Запад;1;2;hogwarts_core:wizard_scholar_2;Арка;Живой портрет Хогвартса
+3;-17;91;6;Запад;2;2;hogwarts_core:witch_portrait_3;Астролябия;Живой портрет Хогвартса
+3;-17;91;11;Запад;1;2;hogwarts_core:medieval_noble_4;Слизерин;Живой портрет Хогвартса
+3;-14;91;-17;Север;2;3;hogwarts_core:witch_portrait_2;Озеро;Живой портрет Хогвартса
+3;-14;91;17;Юг;2;3;hogwarts_core:headmaster_phineas;Зелья;Финеас Найджелус Блэк
+3;-4;91;-17;Север;1;2;hogwarts_core:medieval_noble_3;Гриффиндор;Живой портрет Хогвартса
+3;-4;91;17;Юг;2;3;hogwarts_core:wizard_scholar_5;Феникс;Живой портрет Хогвартса
+3;6;91;17;Юг;2;2;hogwarts_core:witch_portrait_6;Гримуар;Живой портрет Хогвартса
+3;11;91;-17;Север;2;3;hogwarts_core:snowy_owl_perch;Озеро;Почтовая сова в сумерках
+3;11;91;17;Юг;3;2;hogwarts_core:quidditch_skies;Снитч;Квиддич в небе Хогвартса
+3;17;91;-14;Восток;2;3;hogwarts_core:founder_gryffindor;Гриффиндор;Годрик Гриффиндор
+3;17;91;11;Восток;2;3;hogwarts_core:headmaster_dilys;Арка;Дилис Дервент
+4;-17;99;-14;Запад;2;3;hogwarts_core:founder_slytherin;Слизерин;Салазар Слизерин
+4;-17;99;-4;Запад;2;2;hogwarts_core:sir_cadogan;Кэдоган;Сэр Кэдоган на белом пони
+4;-17;99;6;Запад;1;2;hogwarts_core:witch_portrait_1;Когтевран;Живой портрет Хогвартса
+4;-17;99;11;Запад;2;2;hogwarts_core:medieval_noble_2;Снитч;Живой портрет Хогвартса
+4;-14;99;-17;Север;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+4;-14;99;17;Юг;2;3;hogwarts_core:headmaster_albus;Дамблдор;Профессор Альбус Дамблдор
+4;-4;99;-17;Север;2;2;hogwarts_core:medieval_noble_1;Герб;Живой портрет Хогвартса
+4;-4;99;17;Юг;2;3;hogwarts_core:wizard_scholar_3;Дамблдор;Живой портрет Хогвартса
+4;6;99;17;Юг;1;2;hogwarts_core:witch_portrait_4;Феникс;Живой портрет Хогвартса
+4;11;99;-17;Север;2;2;hogwarts_core:astronomical_chart;Астролябия;Астрономическая карта звёзд
+4;11;99;17;Юг;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+4;17;99;-14;Восток;3;2;hogwarts_core:ancient_library;Гримуар;Древняя библиотека Хогвартса
+4;17;99;-4;Восток;2;3;hogwarts_core:headmaster_armando;Феникс;Директор Армандо Диппет
+4;17;99;6;Восток;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+4;17;99;11;Восток;2;3;hogwarts_core:witch_portrait_5;Пуффендуй;Живой портрет Хогвартса
+5;-17;107;-14;Запад;2;2;hogwarts_core:witch_portrait_6;Гримуар;Живой портрет Хогвартса
+5;-17;107;-4;Запад;3;2;hogwarts_core:quidditch_skies;Снитч;Квиддич в небе Хогвартса
+5;-17;107;6;Запад;2;3;hogwarts_core:founder_hufflepuff;Пуффендуй;Пенелопа Пуффендуй
+5;-17;107;11;Запад;1;2;hogwarts_core:wizard_scholar_2;Арка;Живой портрет Хогвартса
+5;-14;107;-17;Север;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+5;-14;107;17;Юг;1;2;hogwarts_core:medieval_noble_3;Гриффиндор;Живой портрет Хогвартса
+5;-4;107;-17;Север;2;2;hogwarts_core:sir_cadogan;Кэдоган;Сэр Кэдоган на белом пони
+5;-4;107;17;Юг;2;3;hogwarts_core:snowy_owl_perch;Озеро;Почтовая сова в сумерках
+5;6;107;-17;Север;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+5;6;107;17;Юг;2;3;hogwarts_core:headmaster_phineas;Зелья;Финеас Найджелус Блэк
+5;11;107;-17;Север;2;3;hogwarts_core:witch_portrait_2;Озеро;Живой портрет Хогвартса
+5;11;107;17;Юг;2;3;hogwarts_core:wizard_scholar_5;Феникс;Живой портрет Хогвартса
+5;17;107;-14;Восток;2;2;hogwarts_core:witch_portrait_3;Астролябия;Живой портрет Хогвартса
+5;17;107;-4;Восток;1;2;hogwarts_core:medieval_noble_4;Слизерин;Живой портрет Хогвартса
+5;17;107;6;Восток;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+5;17;107;11;Восток;2;3;hogwarts_core:headmaster_dilys;Арка;Дилис Дервент
+6;-17;115;-14;Запад;2;3;hogwarts_core:founder_slytherin;Слизерин;Салазар Слизерин
+6;-17;115;6;Запад;2;2;hogwarts_core:sir_cadogan;Кэдоган;Сэр Кэдоган на белом пони
+6;-17;115;11;Запад;1;2;hogwarts_core:witch_portrait_1;Когтевран;Живой портрет Хогвартса
+6;-14;115;-17;Север;1;2;hogwarts_core:wizard_scholar_6;Зелья;Живой портрет Хогвартса
+6;-14;115;17;Юг;2;3;hogwarts_core:headmaster_albus;Дамблдор;Профессор Альбус Дамблдор
+6;-4;115;-17;Север;2;2;hogwarts_core:medieval_noble_1;Герб;Живой портрет Хогвартса
+6;-4;115;17;Юг;2;3;hogwarts_core:wizard_scholar_3;Дамблдор;Живой портрет Хогвартса
+6;6;115;17;Юг;1;2;hogwarts_core:witch_portrait_4;Феникс;Живой портрет Хогвартса
+6;11;115;-17;Север;2;2;hogwarts_core:astronomical_chart;Астролябия;Астрономическая карта звёзд
+6;11;115;17;Юг;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+6;17;115;-14;Восток;2;2;hogwarts_core:medieval_noble_2;Снитч;Живой портрет Хогвартса
+6;17;115;-4;Восток;3;2;hogwarts_core:ancient_library;Гримуар;Древняя библиотека Хогвартса
+6;17;115;6;Восток;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+6;17;115;11;Восток;2;2;hogwarts_core:wizard_scholar_4;Герб;Живой портрет Хогвартса
+7;-17;123;-14;Запад;2;3;hogwarts_core:wizard_scholar_5;Феникс;Живой портрет Хогвартса
+7;-17;123;6;Запад;2;2;hogwarts_core:witch_portrait_6;Гримуар;Живой портрет Хогвартса
+7;-17;123;11;Запад;3;2;hogwarts_core:quidditch_skies;Снитч;Квиддич в небе Хогвартса
+7;-14;123;-17;Север;2;3;hogwarts_core:witch_portrait_5;Пуффендуй;Живой портрет Хогвартса
+7;-14;123;17;Юг;2;3;hogwarts_core:witch_portrait_2;Озеро;Живой портрет Хогвартса
+7;-4;123;-17;Север;3;2;hogwarts_core:forbidden_forest_moon;Патронус;Запретный лес и Патронус-олень
+7;-4;123;17;Юг;1;2;hogwarts_core:medieval_noble_3;Гриффиндор;Живой портрет Хогвартса
+7;6;123;-17;Север;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+7;6;123;17;Юг;2;3;hogwarts_core:snowy_owl_perch;Озеро;Почтовая сова в сумерках
+7;11;123;-17;Север;1;2;hogwarts_core:wizard_scholar_1;Гримуар;Живой портрет Хогвартса
+7;11;123;17;Юг;2;3;hogwarts_core:headmaster_phineas;Зелья;Финеас Найджелус Блэк
+7;17;123;-14;Восток;2;3;hogwarts_core:founder_hufflepuff;Пуффендуй;Пенелопа Пуффендуй
+7;17;123;1;Восток;1;2;hogwarts_core:wizard_scholar_2;Арка;Живой портрет Хогвартса
+7;17;123;6;Восток;1;2;hogwarts_core:witch_portrait_4;Феникс;Живой портрет Хогвартса
+7;17;123;11;Восток;1;2;hogwarts_core:medieval_noble_4;Слизерин;Живой портрет Хогвартса

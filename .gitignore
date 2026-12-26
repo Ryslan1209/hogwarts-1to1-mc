@@ -1,0 +1,33 @@
+# Local / unrelated folders & large archives
+Academy/
+Hogwarts_1_20_1.zip
+
+# Generated worlds, backups, logs, release staging & downloads (delivered via GitHub Releases!)
+Hogwarts_1_20_1/artifacts/backups/
+Hogwarts_1_20_1/artifacts/downloads/
+Hogwarts_1_20_1/artifacts/launch/
+Hogwarts_1_20_1/artifacts/release_staging/
+Hogwarts_1_20_1/game_instance/logs/
+Hogwarts_1_20_1/game_instance/saves/
+Hogwarts_1_20_1/game_instance/natives/
+Hogwarts_1_20_1/game_instance/mods/*.jar
+Hogwarts_1_20_1/game_instance/usercache.json
+Hogwarts_1_20_1/game_instance/usernamecache.json
+Hogwarts_1_20_1/game_instance/options.txt
+Hogwarts_1_20_1/game_instance/.launcher_state.json
+Hogwarts_1_20_1/game_instance/launcher_settings.json
+Hogwarts_1_20_1/game_instance/config/voicechat/username-cache.json
+
+# Gradle & build caches
+Hogwarts_1_20_1/mod_src/**/.gradle/
+Hogwarts_1_20_1/mod_src/**/build/
+Hogwarts_1_20_1/mod_src/**/run/
+
+# Python & OS temp files
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

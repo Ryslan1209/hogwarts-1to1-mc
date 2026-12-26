@@ -1,0 +1,17 @@
+{
+  "blocks": 533647,
+  "block_entities": 24,
+  "entities": 194,
+  "chunks": 169,
+  "region_files": 4,
+  "entity_region_files": 4,
+  "chunk_bounds": [
+    -6,
+    6,
+    -6,
+    6
+  ],
+  "portraits": 125,
+  "moving_staircases": 6,
+  "floors": 8
+}

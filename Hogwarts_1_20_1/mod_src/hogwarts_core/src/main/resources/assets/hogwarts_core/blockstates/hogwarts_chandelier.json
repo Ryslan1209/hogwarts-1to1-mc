@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "grand=false": {
+      "model": "hogwarts_core:block/hogwarts_chandelier"
+    },
+    "grand=true": {
+      "model": "hogwarts_core:block/hogwarts_chandelier"
+    }
+  }
+}

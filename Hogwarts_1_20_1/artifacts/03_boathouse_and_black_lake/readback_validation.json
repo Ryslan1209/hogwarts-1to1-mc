@@ -1,0 +1,87 @@
+{
+  "chunks_read": 22908,
+  "non_air_blocks": 128854078,
+  "unique_block_types": 136,
+  "spawn": [
+    28,
+    65,
+    32
+  ],
+  "level_name": "Hogwarts 1:1 — Канон (Вариант A): Башня, Большой зал и Лодочный сарай",
+  "deep_ocean_floor_chunks_ok": "121/121",
+  "block_entities": 715,
+  "entities": {
+    "minecraft:painting": 145,
+    "minecraft:armor_stand": 14,
+    "create:super_glue": 60,
+    "minecraft:salmon": 204,
+    "minecraft:cod": 128,
+    "minecraft:glow_squid": 64,
+    "minecraft:squid": 67,
+    "minecraft:boat": 8,
+    "minecraft:turtle": 10,
+    "minecraft:axolotl": 12
+  },
+  "chunks": 22908,
+  "slab_chandelier_remnants": 0,
+  "minecraft_light_blocks_castle": 434,
+  "custom_lights_be_disk": {
+    "hogwarts_core:hogwarts_chandelier": 6,
+    "hogwarts_core:gothic_candelabra": 32,
+    "hogwarts_core:courtyard_brazier": 19,
+    "hogwarts_core:hogwarts_wall_sconce": 56
+  },
+  "lighting_zones": {
+    "spawn": 11,
+    "east_courtyard": {
+      "walkable": 242,
+      "min": 9,
+      "avg": 11.7,
+      "max": 14
+    },
+    "main_doors": {
+      "walkable": 33,
+      "min": 9,
+      "avg": 9.91,
+      "max": 12
+    },
+    "entrance_hall": {
+      "walkable": 584,
+      "min": 9,
+      "avg": 11.35,
+      "max": 14
+    },
+    "tower_foyer": {
+      "walkable": 644,
+      "min": 9,
+      "avg": 11.05,
+      "max": 14
+    },
+    "great_hall": {
+      "walkable": 919,
+      "min": 9,
+      "avg": 9.96,
+      "max": 14
+    },
+    "boathouse_quays": {
+      "walkable": 336,
+      "min": 8,
+      "avg": 10.51,
+      "max": 14
+    }
+  },
+  "broken_chains_sections": 0,
+  "enchanted_ceiling_blocks": 2077,
+  "enchanted_ceiling_y": [
+    93
+  ],
+  "enchanted_ceiling_master_be": [
+    [
+      0,
+      93,
+      78
+    ]
+  ],
+  "aquatic_mobs_disk": 454,
+  "aquatic_mobs_near_piers": 0
+}
